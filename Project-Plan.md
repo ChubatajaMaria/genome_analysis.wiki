@@ -180,7 +180,7 @@ Identify potential time bottlenecks.
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
 | **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 8 | Flye |
-|  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | Trimmomatic |
+|  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | FastQC, Trimmomatic |
 |  | **Extra:** Assembly with different parameters or assemblers | April 7 | 12 | Canu, Shasta |
 |  | Polish the assembly with Illumina reads | April 10 | 6–8 | Pilon |
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
@@ -194,7 +194,7 @@ Identify potential time bottlenecks.
 |  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, HISAT2, STAR |
 | **Phase 5: Advanced Analysis and Investigations** | Validate RNA mapping results | May 9 | 8 | Samtool|
 |  | Read counting | May 14 | 6 | featureCounts, HTSeq |
-|  | **Extra:** Gene enrichment analysis for unique and/or DEGs in *N. japonicum* | May 14 | 6 | GOseq, clusterProfiler |
+|  | **Extra:** Gene enrichment analysis for unique and/or DEGs in *N. japonicum* | May 14 | 6 | rrvgo |
 |  | **Extra:** Plot synteny with a related genome (DNA sequence identity or protein position) | May 14 | 6 | SynMap, MCScanX |
 |  | **Extra:** Identify duplicated genes | May 14 | 6 | OrthoFinder, DupGen_finder |
 | **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
