@@ -91,7 +91,7 @@ Yahs (~1 h, 4 cores)
 
 Trinity (~5.5 h, 4 cores)
 
-Assembly Evaluation
+### Assembly Evaluation
 
 Quast (<15 min, 1 core)
 
@@ -119,7 +119,7 @@ hisat2 (~20 min, 16 cores)
 
 STAR (~15 min, 8 cores)
 
-Differential Expression Analysis
+### Differential Expression Analysis
 
 featureCounts (~12 h to map 6 RNA samples and count, 1 core)
 
