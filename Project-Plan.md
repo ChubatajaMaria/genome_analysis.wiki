@@ -34,6 +34,7 @@ tolerance mechanism and the evolution of resilient plants.
 
 # Workflow
 ● Reads preprocessing: trimming + quality check (before and after)
+Besause data in the paper is already preprocessed we will do it just to check how it works. Thwere will be used one Illumina DNA sample.
 
 ● Genome assembly of Nanopore reads.
 
@@ -73,7 +74,7 @@ Here is a list of software tools that will be used:
 
 Flye (~5 h, 16 cores)
 
-Canu (~17 h, 4 cores)
+Canu (~17 h, 4 cores) takes a lot of time so, w e
 
 Pilon (~12 h, 2 cores, including read mapping)
 
