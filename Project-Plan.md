@@ -185,7 +185,7 @@ Identify potential time bottlenecks.
 |  | Polish the assembly with Illumina reads | April 10 | 6–8 | Pilon |
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 12 | Merqury |
-|  | Structural and functional annotation | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
+|  | Structural and functional annotation | April 25 | 8–10 | BRAKER2, EggNOG-mapper|
 |  | **Extra:** Assemble and annotate the chloroplast genome | April 25 | 8–10 | Prokka, Geneious |
 | **Phase 4: Differential Expression and Comparative Genomics** | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
 |  | **Extra:** Scaffold assembly with Hi-C data | April 28 | 8 | Hi-C tools |
