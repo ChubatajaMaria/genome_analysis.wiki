@@ -34,22 +34,34 @@ tolerance mechanism and the evolution of resilient plants.
 
 # Workflow
 ● Reads preprocessing: trimming + quality check (before and after)
+
 ● Genome assembly of Nanopore reads.
+
 ● Polish the assembly with Illumina reads.
+
 ● Assembly quality assessment with Busco and Quast.
+
 ● Structural and functional annotation.
+
 ● Differential expression analysis (including different comparisons)
+
 Extra analyses:
 ● Assembly with different parameters or assemblers.
+
 ● Assembly evaluation with Merqury.
+
 ● Scaffold assembly with HiC data.
+
 ● Assemble and annotate the chloroplast genome
+
 ● Find unique genes in N. japonicum and DEGs in the Chloroplast genome
+
 ● Gene enrichment analysis for unique and/or DEGs in N. japonicum.
+
 ● Plot synteny with a related genome, either based on DNA sequence identity or on
 protein position
+
 ● Identify duplicated genes
-28
 
 
 ## Software
