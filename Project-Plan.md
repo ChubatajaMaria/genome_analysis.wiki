@@ -195,9 +195,6 @@ Identify potential time bottlenecks.
 |  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, STAR |
 | **Phase 5: Advanced Analysis and Investigations** | Validate RNA mapping results | May 9 | 8 | Samtool|
 |  | Read counting | May 14 | 6 | featureCounts, HTSeq |
-|  | **Extra:** Gene enrichment analysis for unique and/or DEGs in *N. japonicum* | May 14 | 6 | rrvgo |
-|  | **Extra:** Plot synteny with a related genome (DNA sequence identity or protein position) | May 14 | 6 | SynMap, MCScanX |
-|  | **Extra:** Identify duplicated genes | May 14 | 6 | OrthoFinder, DupGen_finder |
 | **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
 |  | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
 |  | Project presentations | May 28 | 4 | PowerPoint|
