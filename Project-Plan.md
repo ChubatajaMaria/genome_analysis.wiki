@@ -171,24 +171,36 @@ Use cloud or high-performance computing (HPC) if available to distribute workloa
 Identify potential time bottlenecks.
 # Project Timeline  
 
-# Project Timeline and Task Breakdown
+# Project Timeline 
+
+# Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
 
 | **Phase** | **Task** | **Deadline** | **Estimated Time (hrs)** | **Software/Tools** |
 |-----------|---------|-------------|----------------------|------------------|
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
-| **Phase 2: Genome Assembly and Preprocessing** | Start genome assembly runs | April 7 | 8-10 | Flye |
-|  | Reads Preprocessing (Trimming + Quality Check) | April 7 | 6 | Pilon |
-|  | DNA mapping and initial genome assembly results | April 10 | 6–8 | Minimap2, BWA, Samtools |
-| **Phase 3: Data Polishing and Annotation** | Polish genome assembly (paper II) | April 22 | 12 | Pilon |
-|  | Complete annotation and binning | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
-| **Phase 4: Comparative and Functional Analysis** | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
+| **Phase 2: Reads Preprocessing and Genome Assembly** | Reads preprocessing: trimming + quality check (before and after) | April 7 | 6 | Pilon |
+|  | Genome assembly of Nanopore reads | April 7 | 10–12 | Flye |
+|  | **Extra:** Assembly with different parameters or assemblers | April 7 | 10–12 | Flye, Canu, Shasta |
+|  | Polish the assembly with Illumina reads | April 10 | 6–8 | Minimap2, BWA, Samtools |
+| **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
+|  | **Extra:** Assembly evaluation with Merqury | April 22 | 12 | Merqury |
+|  | Structural and functional annotation | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
+|  | **Extra:** Assemble and annotate the chloroplast genome | April 25 | 8–10 | Prokka, Geneious |
+| **Phase 4: Differential Expression and Comparative Genomics** | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
+|  | **Extra:** Scaffold assembly with Hi-C data | April 28 | 8 | Hi-C tools |
+|  | Differential expression analysis (including different comparisons) | April 28 | 8 | DESeq2, edgeR |
+|  | **Extra:** Find unique genes in *N. japonicum* and DEGs in the chloroplast genome | April 28 | 8 | DESeq2, edgeR, IQ-TREE |
 |  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, HISAT2, STAR |
-| **Phase 5: Advanced Analysis and Validation** | Validate RNA mapping results | May 9 | 8 | Samtools, RSeQC |
+| **Phase 5: Advanced Analysis and Investigations** | Validate RNA mapping results | May 9 | 8 | Samtools, RSeQC |
 |  | Read counting | May 14 | 6 | featureCounts, HTSeq |
+|  | **Extra:** Gene enrichment analysis for unique and/or DEGs in *N. japonicum* | May 14 | 6 | GOseq, clusterProfiler |
+|  | **Extra:** Plot synteny with a related genome (DNA sequence identity or protein position) | May 14 | 6 | SynMap, MCScanX |
+|  | **Extra:** Identify duplicated genes | May 14 | 6 | OrthoFinder, DupGen_finder |
 | **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
-|  | Summarize results and finalize wiki documentation | May 23 | 6 | Markdown, GitHub Wiki |
+|  | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
 |  | Project presentations | May 28 | 4 | PowerPoint|
+
 
 ---
 y + Duplicated Genes)  
