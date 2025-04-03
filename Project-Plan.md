@@ -43,14 +43,6 @@ Extra analyses:
 
 ● Assemble and annotate the chloroplast genome
 
-● Find unique genes in N. japonicum and DEGs in the Chloroplast genome
-
-● Gene enrichment analysis for unique and/or DEGs in N. japonicum.
-
-● Plot synteny with a related genome, either based on DNA sequence identity or on
-protein position
-
-● Identify duplicated genes
 
 
 ## Software
