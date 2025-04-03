@@ -38,7 +38,96 @@ Identify the analyses you will perform and their sequence.
 
 ## Software
 
-List the software/tools used (e.g., Trimmomatic, Spades, Trinity, Maker2).
+Here is a list of software tools that will be used:
+
+DNA Assembly
+
+Flye (~5 h, 16 cores)
+
+Canu (~17 h, 4 cores)
+
+Pilon (~12 h, 2 cores, including read mapping)
+
+Deepvariant (~13 h, 4 cores, including read mapping)
+
+RepeatMasker (~1 h 40 min, 4 cores)
+
+GetOrganelle (~2 h, 4 cores) for cpDNA
+
+Assembly Scaffolding
+
+Yahs (~1 h, 4 cores)
+
+RNA Assembly
+
+Trinity (~5.5 h, 4 cores)
+
+Assembly Evaluation
+
+Quast (<15 min, 1 core)
+
+BUSCO (Time not specified)
+
+Merqury (Time not specified)
+
+MUMmerplot (<5 min, 1 core)
+
+Annotation
+
+BRAKER2 (~20 min to map RNA, ~3 h to run BRAKER2, 16 cores)
+
+eggNOGmapper (~2 h, 1 core)
+
+Phylogenetic Placement
+
+GTDB-Tk (~45 min, 16 cores)
+
+Aligners
+
+BWA (~1 h, 2 cores)
+
+hisat2 (~20 min, 16 cores)
+
+STAR (~15 min, 8 cores)
+
+Differential Expression Analysis
+
+featureCounts (~12 h to map 6 RNA samples and count, 1 core)
+
+DESeq2 (Variable, a few minutes)
+
+Gene Enrichment Analysis
+
+rrvgo (Variable, a few minutes)
+
+Protein Clustering
+
+Orthofinder (~15 min - 1 h, 4 cores for proteomes from two species)
+
+## Potential Time Bottlenecks
+The main bottlenecks are software that takes several hours to run, especially with limited CPU cores:
+
+Canu (~17 h, 4 cores) → Very long runtime, could be sped up with more cores.
+
+Pilon (~12 h, 2 cores) → Might slow down further analysis due to read mapping.
+
+Deepvariant (~13 h, 4 cores) → High computational demand.
+
+BRAKER2 (~3 h, 16 cores) → Although it uses many cores, it still takes a significant time.
+
+featureCounts (~12 h, 1 core for 6 RNA samples) → A clear bottleneck since it runs on a single core.
+
+Flye (~5 h, 16 cores) → Takes time, but uses many cores efficiently.
+
+## Suggestions to Reduce Bottlenecks
+Increase core allocation where possible, particularly for Canu, Pilon, and featureCounts.
+
+Consider parallelizing featureCounts across multiple cores if possible.
+
+Pre-filter data before running deepvariant to reduce unnecessary computations.
+
+Use cloud or high-performance computing (HPC) if available to distribute workload efficiently.
+
 
 
 Identify potential time bottlenecks.
