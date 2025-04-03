@@ -171,21 +171,26 @@ Use cloud or high-performance computing (HPC) if available to distribute workloa
 Identify potential time bottlenecks.
 
 # Timeline
-| **Phase** | **Task** | **Deadline** | **Notes** |
-|-----------|---------|-------------|-----------|
-| **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | **Before April 1** | Ensure version control and collaboration are in place |
-| **Phase 2: Genome Assembly and Preprocessing** | Complete project plan | **April 3** | Define analysis workflow and data sources |
-| | Start genome assembly runs | **April 7** | Ensure software and computing resources are ready |
-| | DNA mapping and initial genome assembly results | **April 10** | Verify quality of the assembly |
-| **Phase 3: Data Polishing and Annotation** | Polish genome assembly (paper II) | **April 22** | Resolve errors and finalize assembly |
-| | Complete annotation and binning | **April 25** | Identify functional elements |
-| **Phase 4: Comparative and Functional Analysis** | Finish comparative genomics and bin quality assessment | **April 28** | Ensure high-quality binning |
-| | RNA trimming and mapping | **May 2** | Prepare for expression analysis |
-| **Phase 5: Advanced Analysis and Validation** | Validate RNA mapping results | **May 9** | Perform quality control |
-| | Read counting | **May 14** | Prepare for expression level comparisons |
-| **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | **May 20** | Perform statistical comparisons |
-| | Summarize results and finalize wiki documentation | **May 23** | Ensure all documentation is clear |
-| | Project presentations | **May 28** | Finalize and present findings |
+<html><head></head><body><h3><strong>Updated Timeline</strong></h3>
+
+Phase | Task | Deadline | Estimated Time (hrs) | Software/Tools | Notes
+-- | -- | -- | -- | -- | --
+Phase 1: Initial Setup and Preparation | Set up GitHub repositories | Before April 1 | 2 | GitHub | Ensure version control and collaboration are in place
+  | Complete project plan | April 3 | 4 | GitHub Wiki | Define analysis workflow and data sources
+Phase 2: Genome Assembly and Preprocessing | Start genome assembly runs | April 7 | 10–12 | Flye | Ensure software and computing resources are ready
+  | Reads Preprocessing (Trimming + Quality Check) | April 7 | 6 | Pylon | Ensure data quality before assembly
+  | DNA mapping and initial genome assembly results | April 10 | 6–8 | Minimap2, BWA, Samtools | Verify quality of the assembly
+Phase 3: Data Polishing and Annotation | Polish genome assembly (paper II) | April 22 | 12 | Pylon | Resolve errors and finalize assembly
+  | Complete annotation and binning | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO | Identify functional elements
+Phase 4: Comparative and Functional Analysis | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO | Ensure high-quality binning
+  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, HISAT2, STAR | Prepare for expression analysis
+Phase 5: Advanced Analysis and Validation | Validate RNA mapping results | May 9 | 8 | Samtools, RSeQC | Perform quality control
+  | Read counting | May 14 | 6 | featureCounts, HTSeq | Prepare for expression level comparisons
+Phase 6: Final Processing and Presentation | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE | Perform statistical comparisons
+  | Summarize results and finalize wiki documentation | May 23 | 6 | Markdown, GitHub Wiki | Ensure all documentation is clear
+  | Project presentations | May 28 | 4 | PowerPoint, LaTeX Beamer | Finalize and present findings
+
+</body></html>
 
 
 # Data Management
