@@ -28,6 +28,7 @@ Pilon(2 cores, including read mapping)
 
 ● Differential expression analysis (including different comparisons)
 
+
 Extra analyses:
 
 ● Assembly with different parameters or assemblers.
