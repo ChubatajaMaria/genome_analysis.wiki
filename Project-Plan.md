@@ -15,18 +15,16 @@ underlying such high resilience.
 
 # Workflow
 
-● Reads preprocessing: trimming + quality check (before and after)
-Besause data in the paper is already preprocessed we will do it just to check how it works. Thwere will be used one Illumina DNA sample.
+● Reads preprocessing: trimming + quality check (during Genome Assembly)
+Because data in the paper is already preprocessed we will do it just to check how it works. There will be used one Illumina DNA sample.
 
 ● Genome assembly of Nanopore reads.
 
-For this we will use Flye, it can tak around 8 hours.
-1-5 april
+For this we will use Flye, it can take around 8 hours.
 
 ● Polish the assembly with Illumina reads.
 
-5-7 APril Pylon
-
+Pilon(2 cores, including read mapping)
 
 ● Assembly quality assessment with Busco and Quast.
 
