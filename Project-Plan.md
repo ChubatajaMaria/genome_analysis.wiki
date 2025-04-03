@@ -168,7 +168,7 @@ Identify potential time bottlenecks.
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 4 | Merqury |
 |  | Structural and functional annotation | April 25 | 6 | BRAKER2, EggNOG-mapper|
 |  | **Extra:** Assemble and annotate the chloroplast genome | April 25 | 4 |BRAKER2|
-| **Phase 4: Differential Expression and Comparative Genomics** | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
+| **Phase 4: Differential Expression and Comparative Genomics** | Finish comparative genomics and quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
 |  | **Extra:** Scaffold assembly with Hi-C data | April 28 | 8 | Hi-C tools |
 |  | Differential expression analysis (including different comparisons) | April 28 | 8 | DESeq2, edgeR |
 |  | **Extra:** Find unique genes in *N. japonicum* and DEGs in the chloroplast genome | April 28 | 8 | DESeq2, edgeR, IQ-TREE |
