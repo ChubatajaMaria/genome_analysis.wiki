@@ -160,7 +160,7 @@ Identify potential time bottlenecks.
 |-----------|---------|-------------|----------------------|------------------|
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
-| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 8 | Flye |
+| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 |12| Flye |
 |  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | FastQC, Trimmomatic |
 |  | **Extra:** Assembly with different parameters or assemblers | April 7 | 12 | Canu, Shasta |
 |  | Polish the assembly with Illumina reads | April 10 | 6–8 | Pilon |
