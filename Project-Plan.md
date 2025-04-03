@@ -210,7 +210,7 @@ y + Duplicated Genes)
 
 # Data Management
 
-Identify data types (RNA-seq, WGS, etc.).
+Identify data types (RNA-seq, WGS, etc.).z
 
 Estimate storage requirements.
 
