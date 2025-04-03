@@ -155,7 +155,7 @@ Identify potential time bottlenecks.
 | **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 |12| Flye |
 |  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | FastQC, Trimmomatic |
 |  | **Extra:** Assembly with different parameters or assemblers | April 7 | 12 | Canu, Shasta |
-|  | Polish the assembly with Illumina reads | April 10 | 6–8 | Pilon |
+|  | Polish the assembly with Illumina reads | April 10 | 13 | Pilon |
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 4 | Merqury |
 |  | Structural and functional annotation | April 25 | 6 | BRAKER2, EggNOG-mapper|
