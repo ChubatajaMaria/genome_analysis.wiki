@@ -1,6 +1,6 @@
 # Project Aim
 
-The aim of the project is recreate results for paper 'Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses'.
+The aim of the project is to recreate results from the paper 'Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses'. Analysis will be performed on the third chromosome, not the whole genome, but there must be some similarities in the results.
 
 ## Summary 
 
@@ -32,19 +32,34 @@ tolerance strategies in N. japonicum, providing valuable insights into the heat
 tolerance mechanism and the evolution of resilient plants.
 
 
-# Analysis Workflow
+# Workflow
 
 Identify the analyses you will perform and their sequence.
 
+## Software
+
 List the software/tools used (e.g., Trimmomatic, Spades, Trinity, Maker2).
+
 
 Identify potential time bottlenecks.
 
 # Timeline
+| **Phase** | **Task** | **Deadline** | **Notes** |
+|-----------|---------|-------------|-----------|
+| **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | **Before April 1** | Ensure version control and collaboration are in place |
+| **Phase 2: Genome Assembly and Preprocessing** | Complete project plan | **April 3** | Define analysis workflow and data sources |
+| | Start genome assembly runs | **April 7** | Ensure software and computing resources are ready |
+| | DNA mapping and initial genome assembly results | **April 10** | Verify quality of the assembly |
+| **Phase 3: Data Polishing and Annotation** | Polish genome assembly (paper II) | **April 22** | Resolve errors and finalize assembly |
+| | Complete annotation and binning | **April 25** | Identify functional elements |
+| **Phase 4: Comparative and Functional Analysis** | Finish comparative genomics and bin quality assessment | **April 28** | Ensure high-quality binning |
+| | RNA trimming and mapping | **May 2** | Prepare for expression analysis |
+| **Phase 5: Advanced Analysis and Validation** | Validate RNA mapping results | **May 9** | Perform quality control |
+| | Read counting | **May 14** | Prepare for expression level comparisons |
+| **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | **May 20** | Perform statistical comparisons |
+| | Summarize results and finalize wiki documentation | **May 23** | Ensure all documentation is clear |
+| | Project presentations | **May 28** | Finalize and present findings |
 
-Set checkpoints for completing analyses.
-
-Define deadlines for software runs and data analysis.
 
 # Data Management
 
