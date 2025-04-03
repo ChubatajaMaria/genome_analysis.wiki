@@ -69,11 +69,8 @@ Consider parallelizing featureCounts across multiple cores if possible.
 
 
 Identify potential time bottlenecks.
-# Project Timeline  
+## Project Timeline  
 
-# Project Timeline 
-
-## Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
 
 | **Phase** | **Task** | **Deadline** | **Estimated Time (hrs)** | **Software/Tools** |
 |-----------|---------|-------------|----------------------|------------------|
