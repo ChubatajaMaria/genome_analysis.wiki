@@ -60,11 +60,6 @@ A clear bottleneck since it runs on a single core.
 Flye (~5 h, 16 cores) 
 Takes time, but uses many cores efficiently.
 
-## Suggestions to Reduce Bottlenecks
-Increase core allocation where possible, particularly for Canu, Pilon, and featureCounts.
-
-Consider parallelizing featureCounts across multiple cores if possible.
-
 
 ## Project Timeline  
 
