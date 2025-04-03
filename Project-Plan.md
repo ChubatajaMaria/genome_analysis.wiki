@@ -191,7 +191,8 @@ Identify potential time bottlenecks.
 |  | **Extra:** Scaffold assembly with Hi-C data | April 28 | 8 | Hi-C tools |
 |  | Differential expression analysis (including different comparisons) | April 28 | 8 | DESeq2, edgeR |
 |  | **Extra:** Find unique genes in *N. japonicum* and DEGs in the chloroplast genome | April 28 | 8 | DESeq2, edgeR, IQ-TREE |
-|  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, HISAT2, STAR |
+|  | RNA masking | May 2 | 3 | RepeatMasker |
+|  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, STAR |
 | **Phase 5: Advanced Analysis and Investigations** | Validate RNA mapping results | May 9 | 8 | Samtool|
 |  | Read counting | May 14 | 6 | featureCounts, HTSeq |
 |  | **Extra:** Gene enrichment analysis for unique and/or DEGs in *N. japonicum* | May 14 | 6 | rrvgo |
