@@ -171,43 +171,24 @@ Use cloud or high-performance computing (HPC) if available to distribute workloa
 Identify potential time bottlenecks.
 # Project Timeline  
 
-## **Phase 1: Initial Setup and Preparation**  
-| Task | Deadline | Estimated Time (hrs) | Software/Tools |
-|------|---------|-----------------|------------------|
-| Set up GitHub repositories | **Before April 1** | 2 | GitHub |
-| Complete project plan | **April 3** | 4 | GitHub Wiki |
+# Project Timeline and Task Breakdown
 
-## **Phase 2: Genome Assembly and Preprocessing**  
-| Task | Deadline | Estimated Time (hrs) | Software/Tools |
-|------|---------|-----------------|------------------|
-| Start genome assembly runs | **April 7** | 10–12 | Flye |
-| Reads Preprocessing (Trimming + Quality Check) | **April 7** | 6 | Pilon |
-| DNA mapping and initial genome assembly results | **April 10** | 6–8 | Minimap2, BWA, Samtools |
-
-## **Phase 3: Data Polishing and Annotation**  
-| Task | Deadline | Estimated Time (hrs) | Software/Tools |
-|------|---------|-----------------|------------------|
-| Polish genome assembly (paper II) | **April 22** | 12 | Pilon |
-| Complete annotation and binning | **April 25** | 8–10 | Prokka, EggNOG-mapper, BUSCO |
-
-## **Phase 4: Comparative and Functional Analysis**  
-| Task | Deadline | Estimated Time (hrs) | Software/Tools |
-|------|---------|-----------------|------------------|
-| Finish comparative genomics and bin quality assessment | **April 28** | 8 | QUAST, Merqury, BUSCO |
-| RNA trimming and mapping | **May 2** | 6 | Trimmomatic, HISAT2, STAR |
-
-## **Phase 5: Advanced Analysis and Validation**  
-| Task | Deadline | Estimated Time (hrs) | Software/Tools |
-|------|---------|-----------------|------------------|
-| Validate RNA mapping results | **May 9** | 8 | Samtools, RSeQC |
-| Read counting | **May 14** | 6 | featureCounts, HTSeq |
-
-## **Phase 6: Final Processing and Presentation**  
-| Task | Deadline | Estimated Time (hrs) | Software/Tools |
-|------|---------|-----------------|------------------|
-| Complete DE analysis and phylogeny | **May 20** | 10 | DESeq2, edgeR, IQ-TREE |
-| Summarize results and finalize wiki documentation | **May 23** | 6 | Markdown, GitHub Wiki |
-| Project presentations | **May 28** | 4 | PowerPoint, LaTeX Beamer |
+| **Phase** | **Task** | **Deadline** | **Estimated Time (hrs)** | **Software/Tools** |
+|-----------|---------|-------------|----------------------|------------------|
+| **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
+|  | Complete project plan | April 3 | 4 | GitHub Wiki |
+| **Phase 2: Genome Assembly and Preprocessing** | Start genome assembly runs | April 7 | 10–12 | Flye |
+|  | Reads Preprocessing (Trimming + Quality Check) | April 7 | 6 | Pilon |
+|  | DNA mapping and initial genome assembly results | April 10 | 6–8 | Minimap2, BWA, Samtools |
+| **Phase 3: Data Polishing and Annotation** | Polish genome assembly (paper II) | April 22 | 12 | Pilon |
+|  | Complete annotation and binning | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
+| **Phase 4: Comparative and Functional Analysis** | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
+|  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, HISAT2, STAR |
+| **Phase 5: Advanced Analysis and Validation** | Validate RNA mapping results | May 9 | 8 | Samtools, RSeQC |
+|  | Read counting | May 14 | 6 | featureCounts, HTSeq |
+| **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
+|  | Summarize results and finalize wiki documentation | May 23 | 6 | Markdown, GitHub Wiki |
+|  | Project presentations | May 28 | 4 | PowerPoint|
 
 ---
 y + Duplicated Genes)  
