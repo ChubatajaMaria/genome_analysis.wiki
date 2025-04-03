@@ -180,10 +180,11 @@ Identify potential time bottlenecks.
 |-----------|---------|-------------|----------------------|------------------|
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
-| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 10–12 | Flye |
-|  | **Extra:** Assembly with different parameters or assemblers | April 7 | 10–12 | Flye, Canu, Shasta |
-|  | Polish the assembly with Illumina reads | April 10 | 6–8 | Minimap2, BWA, Samtools |
-|  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | Pilon |
+| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 12 | Flye |
+|  |Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | Trimmomatic |
+|  | **Extra:** Assembly with different parameters or assemblers | April 7 | 12 |Canu, Shasta |
+|  | Polish the assembly with Illumina reads | April 10 | 6–8 | Pilon|
+| 
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 12 | Merqury |
 |  | Structural and functional annotation | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
