@@ -38,9 +38,13 @@ tolerance mechanism and the evolution of resilient plants.
 Besause data in the paper is already preprocessed we will do it just to check how it works. Thwere will be used one Illumina DNA sample.
 
 ● Genome assembly of Nanopore reads.
+
 For this we will use Flye, it can tak around 8 hours.
+1-5 april
 
 ● Polish the assembly with Illumina reads.
+
+5-7 APril Pylon
 
 
 ● Assembly quality assessment with Busco and Quast.
