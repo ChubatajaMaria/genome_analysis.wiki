@@ -46,6 +46,7 @@ tolerance mechanism and the evolution of resilient plants.
 ● Differential expression analysis (including different comparisons)
 
 Extra analyses:
+
 ● Assembly with different parameters or assemblers.
 
 ● Assembly evaluation with Merqury.
