@@ -177,7 +177,7 @@ Identify potential time bottlenecks.
 |-----------|---------|-------------|----------------------|------------------|
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
-| **Phase 2: Genome Assembly and Preprocessing** | Start genome assembly runs | April 7 | 10–12 | Flye |
+| **Phase 2: Genome Assembly and Preprocessing** | Start genome assembly runs | April 7 | 8-10 | Flye |
 |  | Reads Preprocessing (Trimming + Quality Check) | April 7 | 6 | Pilon |
 |  | DNA mapping and initial genome assembly results | April 10 | 6–8 | Minimap2, BWA, Samtools |
 | **Phase 3: Data Polishing and Annotation** | Polish genome assembly (paper II) | April 22 | 12 | Pilon |
