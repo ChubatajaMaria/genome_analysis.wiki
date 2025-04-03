@@ -167,7 +167,7 @@ Identify potential time bottlenecks.
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 4 | Merqury |
 |  | Structural and functional annotation | April 25 | 6 | BRAKER2, EggNOG-mapper|
-|  | **Extra:** Assemble and annotate the chloroplast genome | April 25 | 4 |BRAKER2 |
+|  | **Extra:** Assemble and annotate the chloroplast genome | April 25 | 4 |BRAKER2|
 | **Phase 4: Differential Expression and Comparative Genomics** | Finish comparative genomics and bin quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO |
 |  | **Extra:** Scaffold assembly with Hi-C data | April 28 | 8 | Hi-C tools |
 |  | Differential expression analysis (including different comparisons) | April 28 | 8 | DESeq2, edgeR |
@@ -175,7 +175,7 @@ Identify potential time bottlenecks.
 |  | RNA masking | May 2 | 3 | RepeatMasker |
 |  | RNA trimming and mapping | May 2 | 6 | Trimmomatic, STAR |
 | **Phase 5: Advanced Analysis and Investigations** | Validate RNA mapping results | May 9 | 8 | Samtool|
-|  | Read counting | May 14 | 6 | featureCounts, HTSeq |
+|  | Read counting | May 14 | 6 | STAR, featureCounts|
 | **Phase 6: Final Processing and Presentation** | Complete differential expression analysis analysis| May 20 | 10 | DESeq2, edgeR, IQ-TREE |
 |  | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
 |  | Project presentations | May 28 | 4 | PowerPoint|
