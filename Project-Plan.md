@@ -16,7 +16,9 @@ underlying such high resilience.
 # Workflow
 
 ● Reads preprocessing: trimming + quality check (during Genome Assembly)
-Because data in the paper is already preprocessed we will do it just to check how it works. There will be used one Illumina DNA sample.
+
+Because data in the paper is already preprocessed we will do it just to check how it works. 
+There will be used one Illumina DNA sample.
 
 ● Genome assembly of Nanopore reads.
 
