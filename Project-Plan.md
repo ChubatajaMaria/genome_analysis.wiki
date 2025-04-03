@@ -40,7 +40,7 @@ Identify the analyses you will perform and their sequence.
 
 Here is a list of software tools that will be used:
 
-DNA Assembly
+### DNA Assembly
 
 Flye (~5 h, 16 cores)
 
@@ -54,11 +54,11 @@ RepeatMasker (~1 h 40 min, 4 cores)
 
 GetOrganelle (~2 h, 4 cores) for cpDNA
 
-Assembly Scaffolding
+### Assembly Scaffolding
 
 Yahs (~1 h, 4 cores)
 
-RNA Assembly
+### RNA Assembly
 
 Trinity (~5.5 h, 4 cores)
 
@@ -72,17 +72,17 @@ Merqury (Time not specified)
 
 MUMmerplot (<5 min, 1 core)
 
-Annotation
+### Annotation
 
 BRAKER2 (~20 min to map RNA, ~3 h to run BRAKER2, 16 cores)
 
 eggNOGmapper (~2 h, 1 core)
 
-Phylogenetic Placement
+### Phylogenetic Placement
 
 GTDB-Tk (~45 min, 16 cores)
 
-Aligners
+### Aligners
 
 BWA (~1 h, 2 cores)
 
@@ -96,11 +96,11 @@ featureCounts (~12 h to map 6 RNA samples and count, 1 core)
 
 DESeq2 (Variable, a few minutes)
 
-Gene Enrichment Analysis
+### Gene Enrichment Analysis
 
 rrvgo (Variable, a few minutes)
 
-Protein Clustering
+### Protein Clustering
 
 Orthofinder (~15 min - 1 h, 4 cores for proteomes from two species)
 
