@@ -174,15 +174,16 @@ Identify potential time bottlenecks.
 # Project Timeline 
 
 # Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
+# Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
 
 | **Phase** | **Task** | **Deadline** | **Estimated Time (hrs)** | **Software/Tools** |
 |-----------|---------|-------------|----------------------|------------------|
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
-| **Phase 2: Reads Preprocessing and Genome Assembly** | Reads preprocessing: trimming + quality check (before and after) | April 7 | 6 | Pilon |
-|  | Genome assembly of Nanopore reads | April 7 | 10–12 | Flye |
+| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 10–12 | Flye |
 |  | **Extra:** Assembly with different parameters or assemblers | April 7 | 10–12 | Flye, Canu, Shasta |
 |  | Polish the assembly with Illumina reads | April 10 | 6–8 | Minimap2, BWA, Samtools |
+|  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | Pilon |
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 12 | Merqury |
 |  | Structural and functional annotation | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
