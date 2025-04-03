@@ -178,7 +178,7 @@ Phase | Task | Deadline | Estimated Time (hrs) | Software/Tools | Notes
 Phase 1: Initial Setup and Preparation | Set up GitHub repositories | Before April 1 | 2 | GitHub | Ensure version control and collaboration are in place
   | Complete project plan | April 3 | 4 | GitHub Wiki | Define analysis workflow and data sources
 Phase 2: Genome Assembly and Preprocessing | Start genome assembly runs | April 7 | 10–12 | Flye | Ensure software and computing resources are ready
-  | Reads Preprocessing (Trimming + Quality Check) | April 7 | 6 | Pylon | Ensure data quality before assembly
+  | Reads Preprocessing (Trimming + Quality Check) | April 7 | 6 | Trimmomatic | Ensure data quality before assembly
   | DNA mapping and initial genome assembly results | April 10 | 6–8 | Minimap2, BWA, Samtools | Verify quality of the assembly
 Phase 3: Data Polishing and Annotation | Polish genome assembly (paper II) | April 22 | 12 | Pylon | Resolve errors and finalize assembly
   | Complete annotation and binning | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO | Identify functional elements
