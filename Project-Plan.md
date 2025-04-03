@@ -16,7 +16,7 @@ There will be used one Illumina DNA sample.
 
 ● Genome assembly of Nanopore reads.
 
-For this we will use Flye, it can take around 8 hours.
+We will use Flye, it can take around 8 hours.
 
 ● Polish the assembly with Illumina reads.
 
@@ -32,7 +32,6 @@ Extra analyses:
 
 ● Assembly with different parameters or assemblers.
 
-
 ● Assembly evaluation with Merqury.
 
 ● Scaffold assembly with HiC data.
@@ -43,17 +42,23 @@ Extra analyses:
 
 
 ## Potential Time Bottlenecks
+
 The main bottlenecks are software that takes several hours to run, especially with limited CPU cores:
 
-Canu (~17 h, 4 cores) → Very long runtime, could be sped up with more cores.
+Canu (~17 h, 4 cores) 
+Very long runtime, could be sped up with more cores.
 
-Pilon (~12 h, 2 cores) → Might slow down further analysis due to read mapping.
+Pilon (~12 h, 2 cores) 
+Might slow down further analysis due to read mapping.
 
-BRAKER2 (~3 h, 16 cores) → Although it uses many cores, it still takes a significant time.
+BRAKER2 (~3 h, 16 cores) 
+Although it uses many cores, it still takes a significant time.
 
-featureCounts (~12 h, 1 core for 6 RNA samples) → A clear bottleneck since it runs on a single core.
+featureCounts (~12 h, 1 core for 6 RNA samples) 
+A clear bottleneck since it runs on a single core.
 
-Flye (~5 h, 16 cores) → Takes time, but uses many cores efficiently.
+Flye (~5 h, 16 cores) 
+Takes time, but uses many cores efficiently.
 
 ## Suggestions to Reduce Bottlenecks
 Increase core allocation where possible, particularly for Canu, Pilon, and featureCounts.
@@ -61,8 +66,6 @@ Increase core allocation where possible, particularly for Canu, Pilon, and featu
 Consider parallelizing featureCounts across multiple cores if possible.
 
 
-
-Identify potential time bottlenecks.
 ## Project Timeline  
 
 
