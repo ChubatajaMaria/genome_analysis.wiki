@@ -33,12 +33,15 @@ tolerance mechanism and the evolution of resilient plants.
 
 
 # Workflow
+
 ● Reads preprocessing: trimming + quality check (before and after)
 Besause data in the paper is already preprocessed we will do it just to check how it works. Thwere will be used one Illumina DNA sample.
 
 ● Genome assembly of Nanopore reads.
+For this we will use Flye, it can tak around 8 hours.
 
 ● Polish the assembly with Illumina reads.
+
 
 ● Assembly quality assessment with Busco and Quast.
 
@@ -49,6 +52,7 @@ Besause data in the paper is already preprocessed we will do it just to check ho
 Extra analyses:
 
 ● Assembly with different parameters or assemblers.
+
 
 ● Assembly evaluation with Merqury.
 
