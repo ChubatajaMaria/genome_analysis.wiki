@@ -173,18 +173,16 @@ Identify potential time bottlenecks.
 
 # Project Timeline 
 
-# Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
-# Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
+## Project Timeline and Task Breakdown (Paper IV - Zhou et al. 2023)
 
 | **Phase** | **Task** | **Deadline** | **Estimated Time (hrs)** | **Software/Tools** |
 |-----------|---------|-------------|----------------------|------------------|
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
-| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 12 | Flye |
-|  |Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | Trimmomatic |
-|  | **Extra:** Assembly with different parameters or assemblers | April 7 | 12 |Canu, Shasta |
-|  | Polish the assembly with Illumina reads | April 10 | 6–8 | Pilon|
-| 
+| **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 10–12 | Flye |
+|  | **Extra:** Assembly with different parameters or assemblers | April 7 | 10–12 | Flye, Canu, Shasta |
+|  | Polish the assembly with Illumina reads | April 10 | 6–8 | Minimap2, BWA, Samtools |
+|  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | Pilon |
 | **Phase 3: Assembly Quality and Annotation** | Assembly quality assessment with BUSCO and QUAST | April 22 | 12 | BUSCO, QUAST |
 |  | **Extra:** Assembly evaluation with Merqury | April 22 | 12 | Merqury |
 |  | Structural and functional annotation | April 25 | 8–10 | Prokka, EggNOG-mapper, BUSCO |
@@ -200,12 +198,8 @@ Identify potential time bottlenecks.
 |  | **Extra:** Plot synteny with a related genome (DNA sequence identity or protein position) | May 14 | 6 | SynMap, MCScanX |
 |  | **Extra:** Identify duplicated genes | May 14 | 6 | OrthoFinder, DupGen_finder |
 | **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
-|  | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
+|  | Summarize results and finalize wiki documentation | May 23 | 6 | Markdown, GitHub Wiki |
 |  | Project presentations | May 28 | 4 | PowerPoint|
-
-
----
-y + Duplicated Genes)  
 
 
 # Data Management
