@@ -189,7 +189,5 @@ The project is organized into separate folders for data, analyses, code, and doc
 
 Estimate storage requirements.
 
-# Data Organization
 
-Plan folder structures and naming conventions.
 
