@@ -1,16 +1,10 @@
 # Project Aim
 
-The aim of the project is to recreate results from the paper 'Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses'. Analysis will be performed on the third chromosome, not the whole genome, but there must be some similarities in the results.
+This project aims to explore bioinformatics tools and methods commonly used in analysing sequencing data by re-analyzing the article 'Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses'. The analysis will focus on the third chromosome rather than the whole genome, making a full reevaluation of the paper impossible. However, there should be some similarities and parallels in the results.
 
-## Summary 
+## Summary of the paper
 
-With a diversity of approximately 22,000 species, bryophytes (hornworts,
-liverworts, and mosses) represent a major and diverse lineage of land plants.
-Bryophytes can thrive in many extreme environments as they can endure the
-stresses of drought, heat, and cold. The moss Niphotrichum japonicum
-(Grimmiaceae, Grimmiales) can subsist for extended periods under heat and
-drought conditions, providing a good candidate for studying the genetic basis
-underlying such high resilience. 
+Bryophytes, including Niphotrichum japonicum, are highly resilient to extreme conditions like heat and drought. This study assembled the N. japonicum genome using Nanopore long reads and Hi-C scaffolding, revealing a conserved autosomal structure but a disordered sex chromosome. Comparative analysis identified 10,019 unique genes that may contribute to its resilience, with transcriptome data showing differential expression in response to heat stress. Key findings include conserved heat response mechanisms, species-specific gene expansions, and structural adaptations that enhance thermal tolerance.
 
 
 # Workflow
