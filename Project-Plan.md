@@ -94,13 +94,13 @@ Consider parallelizing featureCounts across multiple cores if possible.
 
 # Data Overview
 
-Nanopore long reads for assembly of chromosome 3
+● Nanopore long reads for assembly of chromosome 3
 
-Illumina short reads for polishing the assembled sequence
+● Illumina short reads for polishing the assembled sequence
 
-Illumina RNA-seq reads for transcriptome analysis under heat stress and - control conditions
+● Illumina RNA-seq reads for transcriptome analysis under heat stress and - control conditions
 
-(Extra) Illumina Hi-C reads for scaffolding
+● (Extra) Illumina Hi-C reads for scaffolding
 
 
 # Data Management
