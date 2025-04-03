@@ -180,6 +180,12 @@ Identify potential time bottlenecks.
 |  | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
 |  | Project presentations | May 28 | 4 | PowerPoint|
 
+# Data Overview
+
+Nanopore long reads for assembly of chromosome 3
+Illumina short reads for polishing the assembled sequence
+Illumina RNA-seq reads for transcriptome analysis under heat stress and - control conditions
+(Extra) Illumina Hi-C reads for scaffolding
 
 # Data Management
 
