@@ -198,7 +198,7 @@ Identify potential time bottlenecks.
 |  | **Extra:** Plot synteny with a related genome (DNA sequence identity or protein position) | May 14 | 6 | SynMap, MCScanX |
 |  | **Extra:** Identify duplicated genes | May 14 | 6 | OrthoFinder, DupGen_finder |
 | **Phase 6: Final Processing and Presentation** | Complete DE analysis and phylogeny | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
-|  | Summarize results and finalize wiki documentation | May 23 | 6 | Markdown, GitHub Wiki |
+|  | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
 |  | Project presentations | May 28 | 4 | PowerPoint|
 
 
