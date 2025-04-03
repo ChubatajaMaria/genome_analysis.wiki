@@ -164,7 +164,7 @@ Identify potential time bottlenecks.
 |  | **Extra:** Scaffold assembly with Hi-C data | April 28 | 4 | Yahs |
 |  | Differential expression analysis (including different comparisons) | April 28 | 8 | DESeq2|
 |  | RNA masking | May 2 | 3 | RepeatMasker |
-|  | RNA trimming and mapping | May 2 | 1 | hisat2 |
+|  | RNA mapping | May 2 | 1 | hisat2 |
 | **Phase 5: Advanced Analysis and Investigations** | Validate RNA mapping results | May 9 | 8 | Samtool|
 |  | Read counting | May 14 | 6 | STAR, featureCounts|
 | **Phase 6: Final Processing and Presentation** | Complete differential expression analysis| May 20 | 10 | DESeq2, edgeR, IQ-TREE |
