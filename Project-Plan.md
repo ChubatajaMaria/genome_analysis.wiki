@@ -63,8 +63,6 @@ Takes time, but uses many cores efficiently.
 
 
 ## Project Timeline  
-
-
 <html><head></head><body>
 Phase | Task | Deadline | Estimated Time (hrs) | Software/Tools
 -- | -- | -- | -- | --
@@ -74,21 +72,21 @@ Phase 2: Genome Assembly and Reads Preprocessing | Genome assembly of Nanopore r
   | Extra: Assembly with different parameters or assemblers | April 7 | 12 | Canu
   | Polish the assembly with Illumina reads | April 10 | 13 | Pilon
   | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | FastQC, Trimmomatic
-Phase 3: Assembly Quality and Comparative Genomics | Assembly quality assessment | April 26 | 12 | BUSCO, QUAST
-  | Extra: Assembly evaluation with Merqury | April 26 | 4 | Merqury
-  | Comparative genomics and quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO
+Phase 3: Differential Expression and Comparative Genomics | Finish comparative genomics and quality assessment | April 28 | 8 | QUAST, Merqury, BUSCO
   | Extra: Scaffold assembly with Hi-C data | May 5 | 4 | Yahs
-Phase 4: RNA Mapping and Annotation | RNA masking | April 20 | 3 | RepeatMasker
-  | RNA mapping | April 28 | 1 | HISAT2
+  | Differential expression analysis | May 20 | 10 | DESeq2, edgeR, IQ-TREE
+Phase 4: Assembly Quality and Annotation | Assembly quality assessment | April 26 | 12 | BUSCO, QUAST
+  | Extra: Assembly evaluation with Merqury | April 26 | 4 | Merqury
   | Structural annotation with BRAKER2 | May 5 | 6 | BRAKER2
   | Functional annotation with EggNOG-mapper | May 5 | 6 | EggNOG-mapper
   | Extra: Assemble and annotate the chloroplast genome | May 5 | 4 | BRAKER2
-Phase 5: Expression Analysis | Read counting | May 9 | 6 | featureCounts
-  | Complete differential expression analysis | May 20 | 10 | DESeq2, edgeR, IQ-TREE
+Phase 5: RNA Mapping and Expression Analysis | RNA masking | April 20 | 3 | RepeatMasker
+  | RNA mapping | April 28 | 1 | HISAT2
+  | Read counting | May 9 | 6 | featureCounts
 Phase 6: Final Processing and Presentation | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki
   | Project presentations | May 27 | 4 | PowerPoint
 
-</body></html>
+
 # Data Overview
 
 ● Nanopore long reads for assembly of chromosome 3
