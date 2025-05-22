@@ -12,6 +12,9 @@
 ![R1](https://github.com/user-attachments/assets/b98593f4-7690-4fb0-b2dd-cc5516827d34)
 
 ![R2](https://github.com/user-attachments/assets/4afcd5c9-2f58-44ad-aabe-1221355d1d6c)
+> ### Per base sequence content
+![R1](https://github.com/user-attachments/assets/2675f6c4-380e-477e-b40b-4c6d88d307b3)
+
 
 ## Trimming
 For trimming we used Pilon.
