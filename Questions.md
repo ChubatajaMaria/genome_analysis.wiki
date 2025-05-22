@@ -90,13 +90,13 @@ No. Different assemblers use different algorithms and strategies to handle overl
 
 ***
 
-_10.​What does it mean that coverage of a genome is 98% at depth of 40X?_
+_10. ​What does it mean that coverage of a genome is 98% at depth of 40X?_
 
 Coverage of 98% means that almost the entire genome has been sequenced.The depth of 40X means that, on average, each base in that 98% region has been sequenced 40 times.T his level of coverage is generally considered very good for reliable genome assembly and analysis.
 
 ***
 
-_11.​Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?_
+_11. ​Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?_
 
 Yes, the letter N appears when the base could not confidently be determined during assembly, often due to low coverage, unresolved regions, or assembly gaps. Other ambiguity codes may also appear but are less common.
 
@@ -111,19 +111,19 @@ Number of contigs shows the fragmentation level of the assembly. N50 is the leng
 
 ***
 
-_13.​How does your assembly compare with the reference assembly? What could have caused the differences?_
+_13. ​How does your assembly compare with the reference assembly? What could have caused the differences?_
 My polished assembly focused only on chromosome 3 and resulted in 48 contigs with a total length of 16.98 Mb. The N50 was 2.06 Mb and the longest contig was 4.65 Mb. In comparison, the reference genome is 191.61 Mb and highly contiguous, with a contig N50 of 6.60 Mb and a longest contig of 15.0 Mb. BUSCO completeness in my assembly was low at 9.4%, compared to approximately 97% in the reference. The differences are expected due to assembling only one chromosome, but the high fragmentation and low gene content may also reflect uneven coverage, unresolved repeats, limited correction during polishing, and lack of manual curation.
 
-_14.​Do you think your assembly is better/worse than the public one?_
+_14.​ Do you think your assembly is better/worse than the public one?_
 
 The public assembly is more complete and contiguous, covering the full genome with higher N50 and BUSCO scores. My assembly focused only on chromosome 3 and, while more fragmented, it shows strong continuity in large regions (L75 of 5). Considering the limited scope and available data, the result is useful for targeted analysis, though not directly comparable in overall quality.
 
 ### Annotation
 
-_18.​What is the difference between structural and functional annotation?_
+_18.​ What is the difference between structural and functional annotation?_
 Structural annotation defines where genes are located in the genome and outlines their features like exons and introns, based on transcript and protein evidence. Functional annotation, on the other hand, assigns biological meaning to these genes by linking them to known functions, gene ontologies, KEGG pathways, and protein domains using homology-based tools.
 
-_19.​What types of features are detected by the software? Would you trust the prediction of some features over others and why?_
+_19. ​What types of features are detected by the software? Would you trust the prediction of some features over others and why?_
 
 BRAKER detects genes, transcripts, coding sequences (CDS), exons, introns, start and stop codons, and splice sites using RNA-seq and protein evidence. eggNOG-mapper detects orthologous groups, functional descriptions, GO terms based on experimental evidence, KEGG pathways, and COG categories using homology.
 
