@@ -79,7 +79,7 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 
 ## Trimming
 
-For trimming we used trimmomatic with parameters below.
+For trimming was used trimmomatic with parameters below.
 
 **HEADCROP:15**: Trims the first 15 bases from the start of each read to remove low-quality or biased bases.
 
