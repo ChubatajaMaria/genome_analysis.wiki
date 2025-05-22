@@ -1,0 +1,162 @@
+1.​ What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?
+FASTQ has 4 lines per read: Identifier (ID), sequence, + optionally followed by the ID, and ASCII-encoded quality scores. Quality shows per-base confidence: each character encodes a Phred score, which reflects how confident the machine is that a base is correct. Paired reads are in two files (R1 and R2) and matched by their IDs (/1 and /2).
+
+2.​ What is read preprocessing?
+Read preprocessing means cleaning raw reads to improve quality. It includes checking quality with tools like FastQC, trimming adapters or low-quality bases with tools like Trimmomatic, and filtering bad reads. This avoids errors and biases in downstream analyses.
+
+3.​ What parameters are of interest when looking into read quality?
+Key read quality parameters: per base quality shows how confident the sequencer is about each base at every position; per sequence quality gives an overall quality score for each read; adapter content checks for any remaining adapter sequences that should have been removed; base composition helps detect imbalances in A, T, G, and C at each position; GC content compares the read’s GC proportion to what is expected for the organism; duplication levels indicate how often the same sequence appears; and overrepresented sequences detect reads that appear too often and may come from contaminants or artifacts.
+
+Genome and Metagenome Assembly
+4.​ What does it mean to assemble genomic reads and what should the output be?
+Assembling genomic reads means reconstructing the DNA sequence from sequencing fragments by aligning overlaps and building consensus. The output is a set of contigs, which are continuous DNA segments representing parts of the genome.
+
+5.​ What information can you get from the plots and reports given by the assembler (if you get any)?
+Flye provides statistics like number of contigs, total length, N50, longest contig, and coverage, which help evaluate assembly continuity and structural completeness. It also generates an assembly graph (.gfa) showing how the assembler connected the data across the genome or within individual contigs, which can help identify possible misassemblies or repeat regions.
+
+6.​ What intermediate steps generate informative output about the assembly?
+The output of Flye includes several intermediate files and folders that provide informative output. 0-assembly/ contains the initial draft assembly. 10-consensus/ contains the consensus sequence refined from read alignments. 20-repeat/ contains the resolved repeat graph and related data. 30-contigger/ contains the final contigs and contig statistics. 40-polishing/ contains base-level polished contigs and coverage information. The file assembly_graph.gfa shows the final assembly graph in GFA format, and assembly_info.txt provides a summary of the assembly. Additionally, flye.log details the run.
+
+7.​ How many contigs do you expect? How many do you obtain?
+In theory, if the sequencing data were perfect, I would expect only one contig, representing the full chromosome. However, the raw assembly with Flye produced 48 contigs, indicating fragmentation likely caused by repeats, sequencing errors, or structural complexity.
+
+8.​ What are “contigs”, “unitigs” and “scaffolds”?
+Contigs are continuous sequences built from overlapping reads; they can be composed of one or more unitigs. Unitigs are high-confidence contigs assembled from unambiguous overlaps with no conflicting paths. Scaffolds are sets of contigs ordered and oriented using linking information like Hi-C reads, often containing gaps.
+
+9.​ Do you expect the same result between different assemblers, for the same data?
+No, different assemblers use different algorithms and strategies, so results can vary. Even with the same data, they may produce different numbers of contigs, lengths, and levels of continuity. For example, Flye and Canu both use an overlap-layout-consensus (OLC) approach designed for long reads, but they differ in steps like alignment methods, scoring systems, and error correction, which can lead to distinct assembly outcomes.
+
+10.​What does it mean that coverage of a genome is 98% at depth of 40X?
+It means 98% of the genome has been sequenced to a depth of at least 40x, meaning that, on average, each base was covered by 40 reads. The remaining part of the genome has lower or no coverage, or is missing due to gaps or difficult regions.
+
+11.​Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?
+Yes, the letter N appears when the base could not confidently be determined during assembly, often due to low coverage, unresolved regions, or assembly gaps. Other ambiguity codes may also appear but are less common.
+
+Assembly evaluation
+12.​ What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three.
+N50 measures how continuous the assembly is. It is the length of the shortest contig among the longest ones that together make up at least 50 percent of the total assembly length. A higher N50 usually indicates longer and more continuous contigs. The number of contigs tells how fragmented the assembly is; fewer contigs suggest a more continuous assembly. Total assembly length is the combined length of all contigs and helps check how close the result is to the expected genome size.
+
+13.​How does your assembly compare with the reference assembly? What could have caused the differences?
+My polished assembly focused only on chromosome 3 and resulted in 48 contigs with a total length of 16.98 Mb. The N50 was 2.06 Mb and the longest contig was 4.65 Mb. In comparison, the reference genome is 191.61 Mb and highly contiguous, with a contig N50 of 6.60 Mb and a longest contig of 15.0 Mb. BUSCO completeness in my assembly was low at 9.4%, compared to approximately 97% in the reference. The differences are expected due to assembling only one chromosome, but the high fragmentation and low gene content may also reflect uneven coverage, unresolved repeats, limited correction during polishing, and lack of manual curation.
+
+14.​Do you think your assembly is better/worse than the public one?
+The public assembly is more complete and contiguous, covering the full genome with higher N50 and BUSCO scores. My assembly focused only on chromosome 3 and, while more fragmented, it shows strong continuity in large regions (L75 of 5). Considering the limited scope and available data, the result is useful for targeted analysis, though not directly comparable in overall quality.
+
+Annotation
+18.​What is the difference between structural and functional annotation?
+Structural annotation defines where genes are located in the genome and outlines their features like exons and introns, based on transcript and protein evidence. Functional annotation, on the other hand, assigns biological meaning to these genes by linking them to known functions, gene ontologies, KEGG pathways, and protein domains using homology-based tools.
+
+19.​What types of features are detected by the software? Would you trust the prediction of some features over others and why?
+BRAKER detects genes, transcripts, coding sequences (CDS), exons, introns, start and stop codons, and splice sites using RNA-seq and protein evidence. eggNOG-mapper detects orthologous groups, functional descriptions, GO terms based on experimental evidence, KEGG pathways, and COG categories using homology.
+
+I would trust some features more than others. In BRAKER, exon and CDS predictions are more reliable because they are supported by RNA-seq alignments. In eggNOG-mapper, I would trust features more when they are linked to seed orthologs with very low e-values, especially GO terms based on experimental evidence, since they indicate strong homology and are backed by biological validation.
+
+20.​ Why is it more difficult to do the functional annotation in eukaryotic genomes?
+Functional annotation is harder in eukaryotes because of complex gene structures, larger genome sizes, alternative splicing, and more non-coding regions compared to prokaryotic genomes. Moreover, the presence of lineage-specific genes means that many genes lack close homologs, especially in non-model species like Niphotrichum japonicum, which makes function prediction by homology less reliable.
+
+21.​ How can you evaluate the quality of the obtained functional annotation?
+The quality of the functional annotation can be evaluated by looking at the strength of the homology evidence, which is reflected by low e-values to seed orthologs and GO terms based on experimental evidence. It can also be assessed by the proportion of annotated proteins, meaning how many obtained at least one annotation, and by how specific the assigned functions are. For example, whether a protein is linked to a defined pathway or just labeled as “function unknown”. A good annotation shows strong matches, high coverage, and clear functional terms.
+
+Homology search
+22.​What available variants of Blast+ are out there and what type of query/database do they use?
+BLAST+ includes several variants based on the type of query and database. blastn compares nucleotide to nucleotide, blastp protein to protein, blastx translates nucleotide to search proteins, tblastn uses protein to search translated nucleotide databases, and tblastx translates both. rpsblast and rpstblastn search conserved domain databases using protein or nucleotide input, respectively.
+
+23. ​How relevant is the output format that you choose?
+The output format is relevant because it affects how the results are used. Human-readable formats are easier to check manually but are not useful for automated analysis. Formats like tabular or XML are harder to read but are structured and better suited for downstream processing. The right format depends on the goal, whether the results are meant to be reviewed by a person or used in a pipeline.
+
+Mapping
+25. ​What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?
+SAM files are plain-text alignment files showing how sequencing reads map to a reference genome. They include info like read names, alignment positions, quality scores, and CIGAR strings. BAM files are their binary, compressed version. We use BAM instead of SAM because they take up less space, are faster to process, can be indexed for quick access, and are better supported by bioinformatics tools.
+
+26.​What percentage of your reads map back to your contigs? Why do you think that is?
+The mapping rates were 9.40%, 8.46%, and 8.55% for the control replicates, and 8.85%, 8.71%, and 9.40% for the heat-treated samples. The low percentages are expected considering that the reference assembly represents only a small portion of the genome, chromosome 3, and the RNA-seq dataset likely includes transcripts from genes not present in the assembly.
+
+27.​What do you interpret from your read coverage differences across the genome?
+The read coverage varies across the assembled chromosome. Several contigs, such as contig_10_pilon, contig_11_pilon, contig_17_pilon, contig_25_pilon, and contig_69_pilon, show high coverage and mean depth, indicating regions with strong transcriptional activity. Other contigs show low or no coverage, suggesting limited or no expression across the dataset. Since only chromosome 3 was assembled and used as the reference, the coverage differences reflect variation in transcriptional activity along this chromosome, rather than across the entire genome.
+
+28.​Do you see big differences between replicates?
+Within each condition, replicates show overall consistent coverage. Control samples range from 22.42× to 24.14×, while heat-treated samples range from 21.19× to 28.73×. The higher value in Heat_treated_42_12h_3 may reflect technical variation or a biological effect, but the differences are not large enough to indicate major inconsistencies between replicates.
+
+Read counting
+30.​ What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?
+
+
+The histogram shows the distribution of total read counts per gene on a log10 scale. Most genes have log10-transformed counts between 2 and 4, corresponding to approximately 100 to 10,000 reads. A smaller number of genes have low counts (log10 < 1), while highly expressed genes (log10 > 4) are less frequent. The majority of genes are expressed, and a count of at least 10 reads is a reasonable threshold to consider a gene as expressed in this context.
+
+Expression analyses
+31.​If your expression results differ from those in the published article, why could it be?
+Compared to the published results by Zhou et al. (2023), this analysis identified fewer differentially expressed genes. A total of 820 genes were significantly regulated (FDR < 0.1), including 287 upregulated and 335 downregulated genes, whereas the original study reported 2,363 DE genes, with over 1,200 upregulated and more than 1,100 downregulated. Still, both analyses highlighted similar gene families, including heat shock proteins, ABC transporters, transcription factors, and other stress-related proteins.
+
+The lower number of detected genes is mainly explained by project limitations. This analysis used only chromosome 3 as reference, excluding transcripts from other genomic regions. The annotation generated with eggNOG-mapper may be less complete than the reference annotation used in the original study. Lower mapping rates and fewer assigned reads also reduced the sensitivity of the differential expression analysis.
+
+Despite these limitations, the observed expression pattern agrees with the published results. Stress-related genes show higher expression in heat-treated samples, while regulatory and transporter genes are more expressed in controls. This reflects a real transcriptional response to heat stress, even within the reduced scope of this dataset.
+
+32.​How do the different samples and replicates cluster together?
+PCA
+
+The principal component analysis (PCA) shows clear clustering by condition. Heat-treated samples group tightly together, indicating a consistent expression profile under heat stress. Control samples are more spread out, showing more variability among replicates. The main separation is along PC1, which explains 69% of the variance and reflects the transcriptional response to heat. PC2 explains 19% of the variance and mostly captures variation within the control group. This clustering pattern suggests a strong and coordinated expression response to the treatment.
+
+33.​How did you sort your differential expression results? Why?
+The differential expression results were sorted based on adjusted p-value to prioritize genes with the strongest statistical support. Genes with an FDR less than 0.1 and an absolute log2FoldChange above 1 were considered significantly regulated. From this set, the top 10 up- and downregulated genes were selected by ordering them by adjusted p-value. This sorting ensures that the reported genes are not only differentially regulated but also reliably detected, reducing the chance of false positives. This approach was used consistently for plotting and for generating the result tables.
+
+34.​Do you need a normalization step? What would you normalize against? Does DESeq do it?
+Yes, a normalization step is needed to account for differences in sequencing depth and RNA composition across samples. Without it, differences in read counts could reflect technical variation rather than true biological differences. DESeq2 performs this step internally using tthe estimateSizeFactors method, which adjusts counts assuming most genes are not differentially expressed. This makes expression values comparable across samples for differential analysis.
+
+To get a 5
+Reads quality control
+1.​ How is the quality of your data?
+The data shows high quality, which was expected considering the reads were already cleaned, with most reads above Q30 and no adapters detected, so trimming focused only on removing low-quality bases. After trimming, the quality remained strong for both read files, with no changes in GC content, duplication, or read length distribution.
+
+2.​ How important is read preprocessing for downstream analyses and why?
+Read preprocessing is essential because low-quality bases or sequencing artifacts can affect downstream analyses like assembly, alignment, or expression quantification. Cleaning the reads improves accuracy, ensures better mapping, reduces errors and the risk of false results, and makes the overall output more reliable.
+
+3.​ What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
+The “fail” in R2’s k-mer content is due to the overrepresentation of "CAAAAAT" at position 1, likely caused by the parameter for trimming low-quality bases at the 5′ end (LEADING:20). This may have exposed the same sequence across many reads that was not originally visible. While this could introduce slight bias in downstream analysis, the bias at position 1 of R2 only affects one end of paired-end reads and is unlikely to compromise the quality of the polishing step. Nevertheless, since the reads were already cleaned before trimming, I used the original clean reads for polishing.
+
+Reads preprocessing
+4.​ How many reads have been discarded after trimming?
+Out of 20,979,851 input read pairs, 83,618 pairs (0.40%) were fully discarded after trimming, meaning 167,236 reads were removed. The rest were either kept as full pairs or retained as unpaired reads.
+
+5.​ How can this affect your future analyses and results?
+The small number of discarded reads (0.40%) is unlikely to affect downstream results. Coverage remains high, and this level of loss doesn’t compromise polishing. However, since the provided reads were already cleaned, I chose to use the original reads for downstream processes.
+
+6.​ How is the quality of your data after trimming?
+After trimming, the data quality remains high. Per base quality improved slightly, especially at the ends, and most positions stayed above Q30. Length distribution, base composition, and duplication levels did not change, which is expected since trimming only removed low-quality bases. The bias in the first 10–12 bases remained, likely from library prep. A single k-mer (CAAAAAT) became overrepresented at position 1 in R2, probably due to the LEADING:20 setting, but this does not affect overall quality. [Click here to see the full results](https://github.com/andrescollazos/GenomeAnalysis/wiki/Quality-control-and-trimming#after-trimming).
+
+7.​ What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why?
+I used a quality threshold of 20 for LEADING, TRAILING, and SLIDINGWINDOW. This means bases with Phred scores below 20 were trimmed from the ends or when a 4-base window dropped below Q20. A Phred score of 20 corresponds to a 1% error rate. The goal was to remove low-confidence bases while preserving as much of the read as possible. However, LEADING:20 likely exposed a repeated sequence at the 5′ end in R2, causing the observed k-mer bias.
+
+Genome and Metagenome Assembly
+8.​ What are the k-mers? What are the problems and benefits of choosing a small or a large k-mer?
+K-mers are all subsequences of length k found in the reads. Assemblers use them to build graphs (like de Bruijn graphs) that help reconstruct the genome. Choosing a small k increases connectivity, which helps in low-coverage regions, but it can create ambiguity in repetitive regions. A large k reduces ambiguity and helps resolve repeats because longer sequences are more likely to be unique, but it requires higher coverage and more accurate reads. If k is too large, the graph may break and the assembly becomes fragmented.
+
+9.​ Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+The read correction step improves the accuracy of raw sequencing reads before assembly begins. It targets common errors in long-read technologies like Nanopore by aligning overlapping reads and correcting mismatches based on consensus. For instance, if most reads agree on a base and one read differs, the assembler assumes it is an error and fixes it. This correction step reduces false overlaps, improves graph construction, and results in more reliable contigs.
+
+Annotation
+10.​ How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+In my contigs, BRAKER predicted 2932 genes, 3225 mRNAs including isoforms, 3225 CDS, 18147 exons, 14922 introns, 3219 start codons, and 3218 stop codons. These values reflect the structural features identified from chromosome 3 only. In comparison, the authors reported 26898 protein-coding genes for the complete genome of Niphotrichum japonicum, which includes all 14 chromosomes. As expected, my annotation includes fewer features, since it covers only a portion of the genome.
+
+11.​ How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
+Out of 3,225 predicted proteins, 1,725 have at least one annotation, and 164 are considered hypothetical proteins. Although none are explicitly labeled as “hypothetical,” this group includes 122 entries with no functional description (marked as “-”), 40 annotated as domains or proteins of unknown function, and 2 labeled as uncharacterized families. These entries lack meaningful annotations despite being predicted coding sequences. This is likely due to a combination of factors, such as lack of significant homology to known proteins, the presence of lineage-specific genes, annotation gaps in reference databases, or incorrect gene predictions. To tackle this, I would run additional tools like InterProScan to detect conserved domains and use broader or more updated protein databases.
+
+Homology search
+14.​What is the e-value and the bitscore? How do they relate to your database’s size? Do we expect low or high values of e-values and bitscores for the best blast matches?
+The e-value is the number of hits expected to occur by chance; the lower it is, the more significant the match. The bitscore measures the quality of the alignment; the higher it is, the better the match. The e-value increases with database size, since more sequences raise the chance of random hits. The bitscore is not affected by database size. For the best matches, low e-values and high bitscores are expected.
+
+Mapping
+15.​What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+mRNA reads may fail to map due to splicing (in eukaryotes), poor genome annotation, sequencing errors, contamination, or reads from unannotated regions. This issue is more common in eukaryotic projects because spliced mRNAs require splice-aware aligners, unlike in prokaryotes where genes are continuous and easier to map.
+
+16.​Why can there be reads that don’t align to genes? How does that relate to the type of sequencing data you are mapping?
+Some reads do not align to genes because the reference assembly includes only chromosome 3, so transcripts originating from other regions of the genome cannot be mapped. Other factors such as unannotated transcripts, non-coding RNAs, novel splice forms, or ambiguous and low-quality reads may also contribute to the unmapped fraction. Since this is RNA-seq data, most reads are expected to map to expressed genes. However, the mapping rate was approximately 8.88%, which reflects the limitations of using a partial assembly for transcriptome alignment.
+
+Expression analyses
+17.​What effect and implications does the p-value selection have on the expression results?
+The p-value threshold affects how many genes are called significant. A lower threshold reduces false positives but may miss real effects. A higher one increases sensitivity but risks including noise. An FDR of 0.1 was used here to balance both, meaning up to 10% of the significant genes may be false positives. This directly affects the number of reported genes and how the response to heat stress is interpreted.
+
+18.​What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
+The q-value is the false discovery rate (FDR) adjusted p-value. It estimates the proportion of false positives among the significant results. The p-value measures the probability of observing the data under the null hypothesis but doesn’t correct for multiple testing. In differential expression, thousands of genes are tested, so using raw p-values increases the risk of false positives. The q-value controls for this. Here, statistical significance was determined using the q-value (adjusted p-value).
+
+19.​What would you do to increase the statistical power of your expression analysis?
+To increase statistical power, the RNA-seq reads should be mapped to the full genome instead of only chromosome 3. This would allow more genes to be included and reduce the loss from unmapped reads. Improving the annotation quality by using a more complete reference would also help. These changes would make the analysis more reliable and allow more confident detection of differentially expressed genes.
