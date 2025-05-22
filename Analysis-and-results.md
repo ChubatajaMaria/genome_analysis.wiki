@@ -1,5 +1,7 @@
 # Preprocessing
 
+> ### Per sequence quality scores
+
 ![](https://github.com/user-attachments/assets/b98593f4-7690-4fb0-b2dd-cc5516827d34)
 
 ![](https://github.com/user-attachments/assets/4afcd5c9-2f58-44ad-aabe-1221355d1d6c)
