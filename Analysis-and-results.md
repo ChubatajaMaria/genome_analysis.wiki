@@ -211,7 +211,9 @@ Functional annotation involves assigning biological meaning to the predicted gen
 # Differential expression analysis
 ## PCA plot
 ![pca plot](https://github.com/user-attachments/assets/f5ab2789-1897-407e-afed-d02de83cfde4)
-
+##  MA plot of gene expression changes under heat stress
+![Image](https://github.com/user-attachments/assets/410ad741-37c4-4ee8-9440-678238951850)
+![Image](https://github.com/user-attachments/assets/d543c12d-5c5d-43e7-bbf3-1ab6b83108f0)
 
 # Merqury (additional analysis)
 
