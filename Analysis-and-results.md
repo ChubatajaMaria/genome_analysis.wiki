@@ -89,6 +89,14 @@ For trimming we used trimmomatic with parameters below.
 
 # Raw genome assembly
 
+Based on `flye.log`:
+
+Total length:	16931230
+	Fragments:	48
+	Fragments N50:	2068996
+	Largest frg:	4646254
+	Scaffolds:	0
+	Mean coverage:	577
 
 # Assembly polishing
 
