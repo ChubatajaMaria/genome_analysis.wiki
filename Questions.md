@@ -116,7 +116,7 @@ My polished assembly focused only on chromosome 3 and resulted in 48 contigs wit
 
 _14.​ Do you think your assembly is better/worse than the public one?_
 
-The public assembly is more complete and contiguous, covering the full genome with higher N50 and BUSCO scores. My assembly focused only on chromosome 3 and, while more fragmented, it shows strong continuity in large regions (L75 of 5). Considering the limited scope and available data, the result is useful for targeted analysis, though not directly comparable in overall quality.
+I focused specifically on chromosome 3 for my assembly, which was more fragmented. In contrast, the public assembly had information about the entire genome and is more complete and contiguous, with higher BUSCO scores. I think, that public assembly is better, but my analusis still can provide interesting insights.
 
 ### Annotation
 
