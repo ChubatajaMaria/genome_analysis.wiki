@@ -2,7 +2,6 @@
 
 
 **[Project Plan](Project-Plan)**
-* [Data Overview](Project-Plan#data-overview)
 
 **[Analysis and results](Analysis-and-results)**
 * [Preprocessing](Analysis-and-results#preprocessing)
