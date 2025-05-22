@@ -3,12 +3,12 @@
 _1.​ What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?_
 
 Each read in a FASTQ file is represented using four lines:
-* @ followed by the sequence identifier (and optionally, additional info)
+* @ followed by the sequence identifier
 * The raw nucleotide sequence (A, T, C, G, or N)
 * Starts with + and may be followed by the same identifier as line 1 (optional)
 * ASCII-encoded quality scores for each base in the sequence (same length as line 2)
 
-
+Paired reads are stored in 2 different files. If file ends with R1 - forward, R2 - reverse. Read IDs typically contain /1 and /2 to distinguish one from another. 
 
 _2.​ What is read preprocessing?_
 
