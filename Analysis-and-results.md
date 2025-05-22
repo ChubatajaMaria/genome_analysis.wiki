@@ -14,6 +14,9 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 </table>
 
 > ### Per sequence quality scores
+
+Average quality per read is around Q35 for R1 and R2, it means, that data is reliable.
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/b98593f4-7690-4fb0-b2dd-cc5516827d34" alt="R1" width="400"/></td>
