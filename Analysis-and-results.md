@@ -4,6 +4,7 @@
 
 > ### Per base sequence quality
 ![R1](https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b)
+![R2](https://github.com/user-attachments/assets/27d04e16-23a2-4424-aa9d-2316aabe0f14)
 
 
 > ### Per sequence quality scores
