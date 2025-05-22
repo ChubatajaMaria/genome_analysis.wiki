@@ -27,17 +27,18 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 ![r1](https://github.com/user-attachments/assets/33263b40-d39c-4bda-901d-9a69859bb11d)
 ![r2](https://github.com/user-attachments/assets/9537893d-fa0d-4fe2-be4a-7610e40b4500)
 
-> ### Sequence Duplication Levels
-![R1](https://github.com/user-attachments/assets/ab21c142-1051-4c81-9f97-63ae748e9435)
-![R2](https://github.com/user-attachments/assets/ca760615-5dae-4be9-8013-dca527093239)
-
 
 > ### Sequence length distribution 
 ![R1](https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470)
 ![IR2](https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889)
 
+> ### Sequence Duplication Levels
+![R1](https://github.com/user-attachments/assets/ab21c142-1051-4c81-9f97-63ae748e9435)
+![R2](https://github.com/user-attachments/assets/ca760615-5dae-4be9-8013-dca527093239)
+
+
 > ### Overrepresented sequences
-** No overrepresented sequences**
+**No overrepresented sequences**
 
 > ### Adapter content
 
