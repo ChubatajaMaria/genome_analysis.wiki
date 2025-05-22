@@ -36,8 +36,8 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 ![R1](https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470)
 ![IR2](https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889)
 
-
-### No overrepresented sequences
+> ### Overrepresented sequences
+** No overrepresented sequences**
 
 > ### Adapter content
 
