@@ -24,6 +24,12 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 
 ![R2](https://github.com/user-attachments/assets/ab24a15d-f1db-40e1-aafe-83c5b6b6dbbe)
 
+> ### FDVDFBVDGBFGFG
+
+![R1](https://github.com/user-attachments/assets/8364c455-21e5-4ce2-b077-ddb939decc41)
+
+![R2](https://github.com/user-attachments/assets/1732d5e4-7673-4a66-ad9a-df24f0b889c3)
+
 > ### Sequence length distribution 
 ![R1](https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470)
 ![IR2](https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889)
