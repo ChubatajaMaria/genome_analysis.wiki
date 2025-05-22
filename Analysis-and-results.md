@@ -216,6 +216,6 @@ Functional annotation involves assigning biological meaning to the predicted gen
 ![Image](https://github.com/user-attachments/assets/d543c12d-5c5d-43e7-bbf3-1ab6b83108f0)
 
 # Merqury (additional analysis)
-
+![Image](https://github.com/user-attachments/assets/ed5c6eb1-ed0e-4a6c-a940-a07a11184361)
 ![Image](https://github.com/user-attachments/assets/027a469b-21a7-4a1e-8c7b-b4e2794eaf9c)
 ![Image](https://github.com/user-attachments/assets/16133d0e-6482-45d0-b81a-491d4001e46a)
