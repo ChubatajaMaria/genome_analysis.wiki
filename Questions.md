@@ -54,7 +54,7 @@ _6.​ What intermediate steps generate informative output about the assembly?_
 
 ***
 
-_7.​ How many contigs do you expect? How many do you obtain?
+_7.​ How many contigs do you expect? How many do you obtain?_
 
 I expected only one contig of the full chromosome.
 
