@@ -24,6 +24,9 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 
 ![R2](https://github.com/user-attachments/assets/ab24a15d-f1db-40e1-aafe-83c5b6b6dbbe)
 
+> ### Sequence length distribution 
+![R1](https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470)
+![IR2](https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889)
 
 ## Trimming
 
@@ -32,6 +35,7 @@ For trimming we used trimmomatic with parameters below.
 **HEADCROP:15**: Trims the first 15 bases from the start of each read to remove low-quality or biased bases.
 
 **MINLEN:136**: Discards any reads shorter than 136 bases after trimming, ensuring only long, high-quality reads are kept.
+
 
 
 # Raw genome assembly
