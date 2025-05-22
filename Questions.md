@@ -100,6 +100,9 @@ _11.​Would you expect to see other letters than A, T, G, C in the DNA sequence
 
 Yes, the letter N appears when the base could not confidently be determined during assembly, often due to low coverage, unresolved regions, or assembly gaps. Other ambiguity codes may also appear but are less common.
 
+
+***
+
 ### Assembly evaluation
 
 _12.​ What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three._
