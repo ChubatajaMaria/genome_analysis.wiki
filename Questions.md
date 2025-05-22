@@ -17,9 +17,14 @@ _2.​ What is read preprocessing?_
 
 Read preprocessing is the step where adapters and low-quality base-calls are removed from sequencing reads with tools like Trimmomatic. It is necessary to avoid errors and improve data quality. The quality can be checked using FastQC.
 
+
+***
+
 _3.​ What parameters are of interest when looking into read quality?_
 
 Key read quality parameters: per base quality shows how confident the sequencer is about each base at every position; per sequence quality gives an overall quality score for each read; adapter content checks for any remaining adapter sequences that should have been removed; base composition helps detect imbalances in A, T, G, and C at each position; GC content compares the read’s GC proportion to what is expected for the organism; duplication levels indicate how often the same sequence appears; and overrepresented sequences detect reads that appear too often and may come from contaminants or artifacts.
+
+***
 
 **Genome and Metagenome Assembly**
 _4.​ What does it mean to assemble genomic reads and what should the output be?_
