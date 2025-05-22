@@ -23,16 +23,20 @@ Read preprocessing is the step where adapters and low-quality base-calls are rem
 
 _3.​ What parameters are of interest when looking into read quality?_
 
-Key read quality parameters: per base quality shows how confident the sequencer is about each base at every position; per sequence quality gives an overall quality score for each read; adapter content checks for any remaining adapter sequences that should have been removed; base composition helps detect imbalances in A, T, G, and C at each position; GC content compares the read’s GC proportion to what is expected for the organism; duplication levels indicate how often the same sequence appears; and overrepresented sequences detect reads that appear too often and may come from contaminants or artifacts.
+When checking read quality, some key parameters to look at are per base quality, which shows how confident the sequencer is at each position, and per sequence quality, which gives an overall score for each read. Adapter content is also important to see if any adapters are still present. Base composition helps spot any imbalance in A, T, G, and C. GC content shows if the amount of G and C matches what we expect for the organism. Duplication levels tell how often the same reads appear, which could be a sign of PCR bias. Overrepresented sequences can point to contamination or technical artifacts.
 
 ***
 
 **Genome and Metagenome Assembly**
 _4.​ What does it mean to assemble genomic reads and what should the output be?_
-Assembling genomic reads means reconstructing the DNA sequence from sequencing fragments by aligning overlaps and building consensus. The output is a set of contigs, which are continuous DNA segments representing parts of the genome.
+Assembling genomic reads means putting together short sequencing reads to reconstruct the original DNA sequence Te output should be contigs.
+
+***
 
 _5.​ What information can you get from the plots and reports given by the assembler (if you get any)?_
-Flye provides statistics like number of contigs, total length, N50, longest contig, and coverage, which help evaluate assembly continuity and structural completeness. It also generates an assembly graph (.gfa) showing how the assembler connected the data across the genome or within individual contigs, which can help identify possible misassemblies or repeat regions.
+Plots and reports provide information about the quality of the assembly: total length of genome, number of contigs, N50(tells length of the average contig), longest contig. It also reports GC content and helps spot problems like fragmented assemblies or missing parts. This info helps you decide if the assembly is complete enough or if more polishing is needed. Graph (.gfa) shows how the assembler connected the data across the genome or within individual contigs, which can help identify possible misassemblies or repeated regions.
+
+***
 
 6.​ What intermediate steps generate informative output about the assembly?
 The output of Flye includes several intermediate files and folders that provide informative output. 0-assembly/ contains the initial draft assembly. 10-consensus/ contains the consensus sequence refined from read alignments. 20-repeat/ contains the resolved repeat graph and related data. 30-contigger/ contains the final contigs and contig statistics. 40-polishing/ contains base-level polished contigs and coverage information. The file assembly_graph.gfa shows the final assembly graph in GFA format, and assembly_info.txt provides a summary of the assembly. Additionally, flye.log details the run.
