@@ -13,7 +13,8 @@
 
 ![R2](https://github.com/user-attachments/assets/4afcd5c9-2f58-44ad-aabe-1221355d1d6c)
 
-
+## Trimming
+For trimming we used Pilon.
 
 # Raw genome assembly
 
