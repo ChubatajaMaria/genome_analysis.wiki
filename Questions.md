@@ -44,13 +44,19 @@ Plots and reports provide information about the quality of the assembly: total l
 
 _6.​ What intermediate steps generate informative output about the assembly?_
 
-**0-assembly/ ** Initial layout and graph construction
+**0-assembly/** Initial layout and graph construction
+
 **10-consensus/** Consensus base calling from overlaps 
+
 **20-repeat/** Resolved repeat graph and related data. 
+
 **30-contigger/** Final contigs and contig statistics. 
-**40-polishing/ ** Polishing and error correction to improve sequence accuracy. 
-**assembly_graph.gfa ** Useful for understanding assembly fragmentation and complex regions, because it can be visualized using additional programs like Bandage to explore how contigs connect.
-**flye.log ** a step-by-step record of the entire assembly process,including parameters, progress, and possible warnings or errors.
+
+**40-polishing/** Polishing and error correction to improve sequence accuracy.
+ 
+**assembly_graph.gfa** Useful for understanding assembly fragmentation and complex regions, because it can be visualized using additional programs like Bandage to explore how contigs connect.
+
+**flye.log** a step-by-step record of the entire assembly process,including parameters, progress, and possible warnings or errors.
 
 ***
 
