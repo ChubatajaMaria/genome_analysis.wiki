@@ -110,7 +110,8 @@ Based on `flye.log`:
 
 QUAST was used on the raw unpolished assembly to evaluate its structural quality before polishing.
 
-<img width="303" alt="Image" src="https://github.com/user-attachments/assets/ed95408b-00d1-463c-bb44-0dfb6398417d" />
+<img width="313" alt="Image" src="https://github.com/user-attachments/assets/9ffeadc6-c4a8-41b3-b54b-c8f2c1f8cf58" />
+
 
 # Assembly polishing
 
