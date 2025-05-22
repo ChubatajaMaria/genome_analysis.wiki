@@ -121,13 +121,20 @@ The public assembly is more complete and contiguous, covering the full genome wi
 ### Annotation
 
 _18.​ What is the difference between structural and functional annotation?_
-Structural annotation defines where genes are located in the genome and outlines their features like exons and introns, based on transcript and protein evidence. Functional annotation, on the other hand, assigns biological meaning to these genes by linking them to known functions, gene ontologies, KEGG pathways, and protein domains using homology-based tools.
+
+Structural annotation is about identifying the physical features in the genome, like where genes are located, what their exon-intron structure is, and where things like start and stop codons appear.
+Functional annotation, on the other hand, tries to figure out what those genes actually do. It involves assigning functions to genes based on homology, known protein domains, or pathway databases.
+
+***
 
 _19. ​What types of features are detected by the software? Would you trust the prediction of some features over others and why?_
 
-BRAKER detects genes, transcripts, coding sequences (CDS), exons, introns, start and stop codons, and splice sites using RNA-seq and protein evidence. eggNOG-mapper detects orthologous groups, functional descriptions, GO terms based on experimental evidence, KEGG pathways, and COG categories using homology.
+In my project, I used BRAKER for structural annotation and eggNOG-mapper for functional annotation. BRAKER detects features like genes, transcripts, coding sequences (CDS), exons, introns, start and stop codons, and splice sites. It uses both RNA-Seq data and protein evidence to predict gene structures more accurately. In our case, the RNA-Seq data came from Niphotrichum japonicum samples exposed to heat stress, which helped BRAKER align real transcripts to the genome and improve gene prediction.
 
-I would trust some features more than others. In BRAKER, exon and CDS predictions are more reliable because they are supported by RNA-seq alignments. In eggNOG-mapper, I would trust features more when they are linked to seed orthologs with very low e-values, especially GO terms based on experimental evidence, since they indicate strong homology and are backed by biological validation.
+eggNOG-mapper detects functional features such as orthologous groups, functional descriptions, Gene Ontology (GO) terms, KEGG pathways, and COG categories by comparing our predicted proteins to known databases.
+
+I would trust some features more than others. For example, in BRAKER, exon and CDS predictions are more reliable when they are supported by RNA-Seq alignments, because this shows actual transcription and splice site usage in N. japonicum. In eggNOG-mapper, I would trust GO terms and KEGG pathway assignments more when they are linked to seed orthologs with strong similarity (low E-values), especially if they are based on experimental evidence. These annotations are more likely to be accurate because they are supported by both sequence similarity and biological data.
+
 
 ***
 
@@ -141,6 +148,9 @@ Functional annotation is harder in eukaryotic genomes because their genes are mo
 _21.​ How can you evaluate the quality of the obtained functional annotation?_
 
 The quality of the functional annotation can be evaluated by looking at the strength of the homology evidence, which is reflected by low e-values to seed orthologs and GO terms based on experimental evidence. It can also be assessed by the proportion of annotated proteins, meaning how many obtained at least one annotation, and by how specific the assigned functions are. For example, whether a protein is linked to a defined pathway or just labeled as “function unknown”. A good annotation shows strong matches, high coverage, and clear functional terms.
+
+***
+
 
 ### Homology search
 
