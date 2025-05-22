@@ -21,7 +21,13 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 
 
 ## Trimming
-For trimming we used Pilon.
+
+For trimming we used trimmomatic with parameters below.
+
+**HEADCROP:15**: Trims the first 15 bases from the start of each read to remove low-quality or biased bases.
+**MINLEN:136**: Discards any reads shorter than 136 bases after trimming, ensuring only long, high-quality reads are kept.
+
+
 
 # Raw genome assembly
 
