@@ -122,6 +122,9 @@ QUAST was used on the raw unpolished assembly to evaluate its structural quality
 # Functional annotation
 
 # Differential expression analysis
+## PCA plot
+![pca plot](https://github.com/user-attachments/assets/f5ab2789-1897-407e-afed-d02de83cfde4)
+
 
 # Merqury (additional analysis)
 
