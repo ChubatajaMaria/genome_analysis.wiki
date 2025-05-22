@@ -6,11 +6,15 @@
 
 **[Analysis and results](Analysis-and-results)**
 * [Data Overview](Project-Plan#data-overview)
-* [Data Overview](Project-Plan#data-overview)
-* [Data Overview](Project-Plan#data-overview)
-* [Data Overview](Project-Plan#data-overview)
-* [Data Overview](Project-Plan#data-overview)
-* [Data Overview](Project-Plan#data-overview)
+* [Raw genome assembly](Analysis-and-results#raw-genome-assembly)
+* [Assembly polishing](Analysis-and-results#assembly-polishing)
+* [Assembly scaffolding (additional analysis)](Analysis-and-results#assembly-scaffolding)
+* [Assembly masking](Analysis-and-results#assembly-masking)
+* [Structural annotation](Analysis-and-results#structural-annotation)
+* [Functional annotation](Analysis-and-results#functional-annotation)
+* [Differential expression analysis](Analysis-and-results#differential-expression-analysis)
+ * [Merqury (additional analysis)](Analysis-and-results#merqury)
+
 
 **[Questions](Questions)**
 
