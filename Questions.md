@@ -131,7 +131,7 @@ I would trust some features more than others. In BRAKER, exon and CDS prediction
 
 _20.​ Why is it more difficult to do the functional annotation in eukaryotic genomes?_
 
-Functional annotation is harder in eukaryotes because of complex gene structures, larger genome sizes, alternative splicing, and more non-coding regions compared to prokaryotic genomes. Moreover, the presence of lineage-specific genes means that many genes lack close homologs, especially in non-model species like Niphotrichum japonicum, which makes function prediction by homology less reliable.
+Functional annotation is harder in eukaryotic genomes because their genes are more complicated—they have introns and exons, and one gene can make different proteins because of alternative splicing. Also, eukaryotic genomes are bigger and have lots of repetitive DNA and non-coding parts, like regulatory regions, which makes it tricky to figure out what’s what. Plus, their sequences aren’t always as similar to known genes, so it’s tougher to predict functions compared to simpler organisms like bacteria.
 
 _21.​ How can you evaluate the quality of the obtained functional annotation?_
 
