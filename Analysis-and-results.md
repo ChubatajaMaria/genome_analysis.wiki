@@ -3,7 +3,7 @@
 ## FastQC Analysis of Raw Illumina Reads
 
 > ### Per base sequence quality
-
+![](https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b)
 
 > ### Per sequence quality scores
 
