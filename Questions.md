@@ -28,6 +28,8 @@ When checking read quality, some key parameters to look at are per base quality,
 ***
 
 **Genome and Metagenome Assembly**
+
+
 _4.​ What does it mean to assemble genomic reads and what should the output be?_
 Assembling genomic reads means putting together short sequencing reads to reconstruct the original DNA sequence Te output should be contigs.
 
