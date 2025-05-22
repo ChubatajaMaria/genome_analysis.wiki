@@ -9,6 +9,12 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 ![R1](https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b) ![R2](https://github.com/user-attachments/assets/27d04e16-23a2-4424-aa9d-2316aabe0f14)
 
 > ### Per sequence quality scores
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/b98593f4-7690-4fb0-b2dd-cc5516827d34" alt="R1" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/4afcd5c9-2f58-44ad-aabe-1221355d1d6c" alt="R2" width="400"/></td>
+  </tr>
+</table>
 
 ![R1](https://github.com/user-attachments/assets/b98593f4-7690-4fb0-b2dd-cc5516827d34)
 
