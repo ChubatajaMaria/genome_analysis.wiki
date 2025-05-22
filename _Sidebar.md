@@ -5,7 +5,6 @@
 * [Data Overview](Project-Plan#data-overview)
 
 **[Analysis and results](Analysis-and-results)**
-* [Data Overview](Project-Plan#data-overview)
 * [Raw genome assembly](Analysis-and-results#raw-genome-assembly)
 * [Assembly polishing](Analysis-and-results#assembly-polishing)
 * [Assembly scaffolding (additional analysis)](Analysis-and-results#assembly-scaffolding)
