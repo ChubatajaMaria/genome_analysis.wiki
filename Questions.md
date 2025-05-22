@@ -91,15 +91,22 @@ No. Different assemblers use different algorithms and strategies to handle overl
 ***
 
 _10.​What does it mean that coverage of a genome is 98% at depth of 40X?_
-It means 98% of the genome has been sequenced to a depth of at least 40x, meaning that, on average, each base was covered by 40 reads. The remaining part of the genome has lower or no coverage, or is missing due to gaps or difficult regions.
+
+Coverage of 98% means that almost the entire genome has been sequenced.The depth of 40X means that, on average, each base in that 98% region has been sequenced 40 times.T his level of coverage is generally considered very good for reliable genome assembly and analysis.
+
+***
 
 _11.​Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?_
+
 Yes, the letter N appears when the base could not confidently be determined during assembly, often due to low coverage, unresolved regions, or assembly gaps. Other ambiguity codes may also appear but are less common.
 
 ### Assembly evaluation
 
 _12.​ What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three._
-N50 measures how continuous the assembly is. It is the length of the shortest contig among the longest ones that together make up at least 50 percent of the total assembly length. A higher N50 usually indicates longer and more continuous contigs. The number of contigs tells how fragmented the assembly is; fewer contigs suggest a more continuous assembly. Total assembly length is the combined length of all contigs and helps check how close the result is to the expected genome size.
+
+Number of contigs shows the fragmentation level of the assembly. N50 is the length of the shortest contig (or scaffold) at 50% of the total genome assembly length. A higher N50 is, more contiguous and better-quality assembly we have. There is also a measure to check GC Content Consistency. The percentage of guanine (G) and cytosine (C) bases in the assembled genome compared to the expected GC content of the species.
+
+***
 
 _13.​How does your assembly compare with the reference assembly? What could have caused the differences?_
 My polished assembly focused only on chromosome 3 and resulted in 48 contigs with a total length of 16.98 Mb. The N50 was 2.06 Mb and the longest contig was 4.65 Mb. In comparison, the reference genome is 191.61 Mb and highly contiguous, with a contig N50 of 6.60 Mb and a longest contig of 15.0 Mb. BUSCO completeness in my assembly was low at 9.4%, compared to approximately 97% in the reference. The differences are expected due to assembling only one chromosome, but the high fragmentation and low gene content may also reflect uneven coverage, unresolved repeats, limited correction during polishing, and lack of manual curation.
