@@ -2,7 +2,7 @@
 
 ## FastQC Analysis of Raw Illumina Reads
 
-> ###Per base sequence quality
+> ### Per base sequence quality
 
 
 > ### Per sequence quality scores
