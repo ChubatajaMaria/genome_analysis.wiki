@@ -69,7 +69,6 @@ Takes time, but uses many cores efficiently.
 | **Phase 1: Initial Setup and Preparation** | Set up GitHub repositories | Before April 1 | 2 | GitHub |
 |  | Complete project plan | April 3 | 4 | GitHub Wiki |
 | **Phase 2: Genome Assembly and Reads Preprocessing** | Genome assembly of Nanopore reads | April 7 | 12 | Flye |
-|  | *Extra:* Assembly with different parameters or assemblers | April 7 | 12 | Canu |
 |  | Polish the assembly with Illumina reads | April 10 | 13 | Pilon |
 |  | Reads preprocessing: trimming + quality check (before and after) | April 12 | 6 | FastQC, Trimmomatic |
 | **Phase 3: Assembly Quality and Comparative Genomics** | Assembly quality assessment | April 26 | 12 | BUSCO, QUAST |
