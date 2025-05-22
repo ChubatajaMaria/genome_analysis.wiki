@@ -6,8 +6,7 @@
 
 The per-base sequence quality for both R1 and R2 reads is consistently high and reliable, with the majority of positions scoring above Q30. A gradual quality drop is observed toward the end of the reads, particularly in R2, but most values remain above Q20, which is still within acceptable limits for most analyses. This decline is typical of Illumina sequencing due to signal decay and phasing issues in later cycles. 
 
-![R1](https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b)
-![R2](https://github.com/user-attachments/assets/27d04e16-23a2-4424-aa9d-2316aabe0f14)
+![R1](https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b) ![R2](https://github.com/user-attachments/assets/27d04e16-23a2-4424-aa9d-2316aabe0f14)
 
 > ### Per sequence quality scores
 
