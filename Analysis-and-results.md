@@ -193,14 +193,20 @@ Only 9.4% of expected single-copy genes were found in the assembly, which is ver
 
 A very high 90.2% of BUSCOs are missing, 9.0% were single-copy and 0.4% were duplicated, 0.4% were fragmented.
 The low BUSCO completeness shows that the genome is likely missing many genes 
+
 # Assembly scaffolding (additional analysis)
 
 
 # Assembly masking
+Before predicting genes, repetitive DNA and low-complexity regions are masked to avoid false positives during annotation. RepeatMasker was used to identify and mask these regions.
 
 # Structural annotation
 
+Structural annotation is the process of predicting genes and their structures (exons, introns, start/stop codons). Tools like BRAKER use both genome and RNA-seq data to generate gene models, combining algorithms like GeneMark-ET and AUGUSTUS
+
 # Functional annotation
+
+Functional annotation involves assigning biological meaning to the predicted genes—such as identifying their roles, pathways, or protein families. Tools like EggNOGmapper use orthology-based methods to annotate genes with known functions from reference databases
 
 # Differential expression analysis
 ## PCA plot
