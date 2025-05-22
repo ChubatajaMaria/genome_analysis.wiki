@@ -31,16 +31,19 @@ When checking read quality, some key parameters to look at are per base quality,
 
 
 _4.​ What does it mean to assemble genomic reads and what should the output be?_
+
 Assembling genomic reads means putting together short sequencing reads to reconstruct the original DNA sequence Te output should be contigs.
 
 ***
 
 _5.​ What information can you get from the plots and reports given by the assembler (if you get any)?_
+
 Plots and reports provide information about the quality of the assembly: total length of genome, number of contigs, N50(tells length of the average contig), longest contig. It also reports GC content and helps spot problems like fragmented assemblies or missing parts. This info helps you decide if the assembly is complete enough or if more polishing is needed. Graph (.gfa) shows how the assembler connected the data across the genome or within individual contigs, which can help identify possible misassemblies or repeated regions.
 
 ***
 
 6.​ What intermediate steps generate informative output about the assembly?
+
 The output of Flye includes several intermediate files and folders that provide informative output. 0-assembly/ contains the initial draft assembly. 10-consensus/ contains the consensus sequence refined from read alignments. 20-repeat/ contains the resolved repeat graph and related data. 30-contigger/ contains the final contigs and contig statistics. 40-polishing/ contains base-level polished contigs and coverage information. The file assembly_graph.gfa shows the final assembly graph in GFA format, and assembly_info.txt provides a summary of the assembly. Additionally, flye.log details the run.
 
 7.​ How many contigs do you expect? How many do you obtain?
