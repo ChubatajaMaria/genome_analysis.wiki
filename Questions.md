@@ -44,12 +44,31 @@ Plots and reports provide information about the quality of the assembly: total l
 
 _6.​ What intermediate steps generate informative output about the assembly?_
 
-The output of Flye includes several intermediate files and folders that provide informative output. 0-assembly/ contains the initial draft assembly. 10-consensus/ contains the consensus sequence refined from read alignments. 20-repeat/ contains the resolved repeat graph and related data. 30-contigger/ contains the final contigs and contig statistics. 40-polishing/ contains base-level polished contigs and coverage information. The file assembly_graph.gfa shows the final assembly graph in GFA format, and assembly_info.txt provides a summary of the assembly. Additionally, flye.log details the run.
+**0-assembly/ ** Initial layout and graph construction
+**10-consensus/** Consensus base calling from overlaps 
+**20-repeat/** Resolved repeat graph and related data. 
+**30-contigger/** Final contigs and contig statistics. 
+**40-polishing/ ** Polishing and error correction to improve sequence accuracy. 
+**assembly_graph.gfa ** Useful for understanding assembly fragmentation and complex regions, because it can be visualized using additional programs like Bandage to explore how contigs connect.
+**flye.log ** a step-by-step record of the entire assembly process,including parameters, progress, and possible warnings or errors.
 
-_7.​ How many contigs do you expect? How many do you obtain?_
-In theory, if the sequencing data were perfect, I would expect only one contig, representing the full chromosome. However, the raw assembly with Flye produced 48 contigs, indicating fragmentation likely caused by repeats, sequencing errors, or structural complexity.
+***
+
+_7.​ How many contigs do you expect? How many do you obtain?
+
+I expected only one contig of the full chromosome.
+
+`grep -c "^>" assembly.fasta`
+`48`
+
+The raw assembly with Flye produced 48 contigs, so it needs polishing or scaffolding.
+
+
+***
+
 
 _8.​ What are “contigs”, “unitigs” and “scaffolds”?_
+
 Contigs are continuous sequences built from overlapping reads; they can be composed of one or more unitigs. Unitigs are high-confidence contigs assembled from unambiguous overlaps with no conflicting paths. Scaffolds are sets of contigs ordered and oriented using linking information like Hi-C reads, often containing gaps.
 
 _9.​ Do you expect the same result between different assemblers, for the same data?_
