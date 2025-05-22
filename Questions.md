@@ -129,9 +129,14 @@ BRAKER detects genes, transcripts, coding sequences (CDS), exons, introns, start
 
 I would trust some features more than others. In BRAKER, exon and CDS predictions are more reliable because they are supported by RNA-seq alignments. In eggNOG-mapper, I would trust features more when they are linked to seed orthologs with very low e-values, especially GO terms based on experimental evidence, since they indicate strong homology and are backed by biological validation.
 
+***
+
 _20.​ Why is it more difficult to do the functional annotation in eukaryotic genomes?_
 
 Functional annotation is harder in eukaryotic genomes because their genes are more complicated—they have introns and exons, and one gene can make different proteins because of alternative splicing. Also, eukaryotic genomes are bigger and have lots of repetitive DNA and non-coding parts, like regulatory regions, which makes it tricky to figure out what’s what. Plus, their sequences aren’t always as similar to known genes, so it’s tougher to predict functions compared to simpler organisms like bacteria.
+
+
+***
 
 _21.​ How can you evaluate the quality of the obtained functional annotation?_
 
