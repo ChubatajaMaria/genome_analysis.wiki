@@ -217,8 +217,7 @@ Functional annotation involves assigning biological meaning to the predicted gen
 ##  MA plot of gene expression changes under heat stress
 
 ![Image](https://github.com/user-attachments/assets/ed5c6eb1-ed0e-4a6c-a940-a07a11184361)
-![Image](https://github.com/user-attachments/assets/410ad741-37c4-4ee8-9440-678238951850)
-![Image](https://github.com/user-attachments/assets/d543c12d-5c5d-43e7-bbf3-1ab6b83108f0)
+
 
 ## Volcano plot with significant genes
 
@@ -226,13 +225,16 @@ Functional annotation involves assigning biological meaning to the predicted gen
 
 ## Top 10 downregulated
 
-<img width="692" alt="Image" src="https://github.com/user-attachments/assets/2c12faa3-21ca-4d42-b2f4-914f7e85ca52" />
+<img width="733" alt="Снимок экрана 2025-05-23 в 01 31 17" src="https://github.com/user-attachments/assets/228bb74e-207a-45c3-b48c-b0d59befa953" />
 
-## TOp 10 upregulated
 
-<img width="686" alt="Снимок экрана 2025-05-23 в 01 28 26" src="https://github.com/user-attachments/assets/cac0f708-35ee-435a-b786-ed73df2652f4" />
+## Top 10 upregulated
+
+<img width="727" alt="Снимок экрана 2025-05-23 в 01 31 43" src="https://github.com/user-attachments/assets/3d5e9595-5d2f-4f68-bf1a-0e1bb7b11a27" />
+
 
 # Merqury (additional analysis)
 
 ![Image](https://github.com/user-attachments/assets/027a469b-21a7-4a1e-8c7b-b4e2794eaf9c)
+
 ![Image](https://github.com/user-attachments/assets/16133d0e-6482-45d0-b81a-491d4001e46a)
