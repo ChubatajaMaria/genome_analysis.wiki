@@ -31,13 +31,9 @@ Pilon(2 cores, including read mapping)
 
 Extra analyses:
 
-● Assembly with different parameters or assemblers.
-
 ● Assembly evaluation with Merqury.
 
 ● Scaffold assembly with HiC data.
-
-● Assemble and annotate the chloroplast genome
 
 
 
