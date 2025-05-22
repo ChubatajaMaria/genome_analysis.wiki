@@ -41,13 +41,9 @@ Extra analyses:
 
 
 
-
 ## Potential Time Bottlenecks
 
 The main bottlenecks are software that takes several hours to run, especially with limited CPU cores:
-
-Canu (~17 h, 4 cores) 
-Very long runtime, could be sped up with more cores.
 
 Pilon (~12 h, 2 cores) 
 Might slow down further analysis due to read mapping.
