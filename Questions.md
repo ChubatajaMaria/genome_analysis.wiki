@@ -1,18 +1,19 @@
-** 1.​ What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?**
-
 **Reads quality control**
 
-_**2.​ What is read preprocessing?**_
+_1.​ What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?_
+
+_2.​ What is read preprocessing?_
+
 Read preprocessing is the step where adapters and low-quality base-calls are removed from sequencing reads with tools like Trimmomatic. It is necessary to avoid errors and improve data quality. The quality can be checked using FastQC.
 
-**3.​ What parameters are of interest when looking into read quality?**
+_3.​ What parameters are of interest when looking into read quality?_
 Key read quality parameters: per base quality shows how confident the sequencer is about each base at every position; per sequence quality gives an overall quality score for each read; adapter content checks for any remaining adapter sequences that should have been removed; base composition helps detect imbalances in A, T, G, and C at each position; GC content compares the read’s GC proportion to what is expected for the organism; duplication levels indicate how often the same sequence appears; and overrepresented sequences detect reads that appear too often and may come from contaminants or artifacts.
 
-Genome and Metagenome Assembly
-**4.​ What does it mean to assemble genomic reads and what should the output be?**
+**Genome and Metagenome Assembly**
+_4.​ What does it mean to assemble genomic reads and what should the output be?_
 Assembling genomic reads means reconstructing the DNA sequence from sequencing fragments by aligning overlaps and building consensus. The output is a set of contigs, which are continuous DNA segments representing parts of the genome.
 
-5.​ What information can you get from the plots and reports given by the assembler (if you get any)?
+_5.​ What information can you get from the plots and reports given by the assembler (if you get any)?_
 Flye provides statistics like number of contigs, total length, N50, longest contig, and coverage, which help evaluate assembly continuity and structural completeness. It also generates an assembly graph (.gfa) showing how the assembler connected the data across the genome or within individual contigs, which can help identify possible misassemblies or repeat regions.
 
 6.​ What intermediate steps generate informative output about the assembly?
