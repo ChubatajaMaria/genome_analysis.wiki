@@ -114,6 +114,81 @@ QUAST was used on the raw unpolished assembly to evaluate its structural quality
 
 # Assembly polishing
 
+To improve the accuracy of my genome assembly, I used Pilon to polish it with high-quality short reads. This step helps correct small errors, such as base mismatches and indels, that are common in assemblies based on long-read data. Pilon compares the draft assembly to the aligned Illumina reads and makes corrections where needed. After polishing, the assembly is more reliable for downstream analyses like annotation or expression studies.
+<h3>🔍 Comparison: Polished vs. Unpolished Assembly</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Metric</th>
+      <th>Unpolished</th>
+      <th>Polished</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong># of contigs</strong></td>
+      <td>45</td>
+      <td>45</td>
+    </tr>
+    <tr>
+      <td><strong>Largest contig</strong></td>
+      <td>4,646,254 bp</td>
+      <td>4,655,324 bp</td>
+    </tr>
+    <tr>
+      <td><strong>Total length</strong></td>
+      <td>16,925,676 bp</td>
+      <td>16,957,658 bp</td>
+    </tr>
+    <tr>
+      <td><strong>GC content</strong></td>
+      <td>42.09%</td>
+      <td>41.92%</td>
+    </tr>
+    <tr>
+      <td><strong>N50</strong></td>
+      <td>2,068,996 bp</td>
+      <td>2,073,017 bp</td>
+    </tr>
+    <tr>
+      <td><strong>N75</strong></td>
+      <td>1,262,558 bp</td>
+      <td>1,264,923 bp</td>
+    </tr>
+    <tr>
+      <td><strong>L50</strong></td>
+      <td>3</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><strong>L75</strong></td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td><strong># N's per 100 kbp</strong></td>
+      <td>0.00</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+
+* The number of contigs stayed the same, but the largest contig and total length slightly increased after polishing.
+
+* A small increase in N50 and N75 suggests the contigs are slightly more continuous.
+
+* GC content slightly decreased, which could reflect more accurate base correction.
+
+* No ambiguous bases (N's) were introduced or removed.
+
+
+Polishing with Pilon made minor improvements to contiguity and accuracy. While the overall structure didn't change much, polishing is still important for base-level corrections, which matter for downstream analysis like annotation or variant detection.
+
+## QUAST evaluation
+
+<img width="268" alt="Image" src="https://github.com/user-attachments/assets/22806458-2966-4236-a4b0-524b170cb021" />
+
 
 # Assembly scaffolding (additional analysis)
 
