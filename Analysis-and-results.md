@@ -6,7 +6,12 @@
 
 The per-base sequence quality for both R1 and R2 reads is consistently high and reliable, with the majority of positions scoring above Q30. A gradual quality drop is observed toward the end of the reads, particularly in R2, but most values remain above Q20, which is still within acceptable limits for most analyses. This decline is typical of Illumina sequencing due to signal decay and phasing issues in later cycles. 
 
-![R1](https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b) ![R2](https://github.com/user-attachments/assets/27d04e16-23a2-4424-aa9d-2316aabe0f14)
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/80ad9340-a964-4831-ba23-53d829177b5b" alt="R1" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/27d04e16-23a2-4424-aa9d-2316aabe0f14" alt="R2" width="400"/></td>
+  </tr>
+</table>
 
 > ### Per sequence quality scores
 <table>
@@ -27,17 +32,29 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 </table>
 
 > ### Per sequence GC content
-![R1](https://github.com/user-attachments/assets/93d339d4-6df6-405d-9506-16b862fe0677)
-![R2](https://github.com/user-attachments/assets/ab24a15d-f1db-40e1-aafe-83c5b6b6dbbe)
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/93d339d4-6df6-405d-9506-16b862fe0677" alt="R1" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/ab24a15d-f1db-40e1-aafe-83c5b6b6dbbe" alt="R2" width="400"/></td>
+  </tr>
+</table>
 
 > ### Per base N content 
-![r1](https://github.com/user-attachments/assets/33263b40-d39c-4bda-901d-9a69859bb11d)
-![r2](https://github.com/user-attachments/assets/9537893d-fa0d-4fe2-be4a-7610e40b4500)
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/33263b40-d39c-4bda-901d-9a69859bb11d" alt="r1" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/9537893d-fa0d-4fe2-be4a-7610e40b4500" alt="r2" width="400"/></td>
+  </tr>
+</table>
 
 
 > ### Sequence length distribution 
-![R1](https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470)
-![IR2](https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889)
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470" alt="R1" width="400"/></td>
+    <td><img src="https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889" alt="IR2" width="400"/></td>
+  </tr>
+</table>)
 
 > ### Sequence Duplication Levels
 ![R1](https://github.com/user-attachments/assets/ab21c142-1051-4c81-9f97-63ae748e9435)
