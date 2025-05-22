@@ -91,7 +91,7 @@ For trimming we used trimmomatic with parameters below.
 
 Based on `flye.log`:
 
-        Total length: 16931230
+Total length: 16931230
 
 	Fragments: 48
 
