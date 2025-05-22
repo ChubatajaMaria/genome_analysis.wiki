@@ -10,6 +10,8 @@ Each read in a FASTQ file is represented using four lines:
 
 Paired reads are stored in 2 different files. If file ends with R1 - forward, R2 - reverse. Read IDs typically contain /1 and /2 to distinguish one from another. 
 
+***
+
 
 _2.​ What is read preprocessing?_
 
