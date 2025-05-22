@@ -27,6 +27,9 @@ Average quality per read is around Q35 for R1 and R2, it means, that data can be
 
 
 > ### Per base sequence content
+
+The proportions of A, G, C,T are mostly remain stable across the read. Only the first 15 bases show an imbalance in both plots. Since this occurs at the beginning of the read, it is unlikely to significantly affect the analysis.
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/2675f6c4-380e-477e-b40b-4c6d88d307b3" alt="R1" width="400"/></td>
@@ -35,9 +38,6 @@ Average quality per read is around Q35 for R1 and R2, it means, that data can be
 </table>
 
 > ### Per sequence GC content
-
-The proportions of A, G, C,T are mostly remain stable across the read. Only the first 15 bases show an imbalance in both plots. Since this occurs at the beginning of the read, it is unlikely to significantly affect the analysis.
-
 
 <table>
   <tr>
