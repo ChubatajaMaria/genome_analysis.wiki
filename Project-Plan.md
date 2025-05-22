@@ -80,7 +80,6 @@ Takes time, but uses many cores efficiently.
 |  | RNA mapping | April 28 | 1 | HISAT2 |
 |  | Structural annotation with BRAKER2 | May 5 | 6 | BRAKER2 |
 |  | Functional annotation with EggNOG-mapper | May 5 | 6 | EggNOG-mapper |
-|  | *Extra:* Assemble and annotate the chloroplast genome | May 5 | 4 | BRAKER2 |
 | **Phase 5: Expression Analysis** | Read counting | May 9 | 6 | featureCounts |
 |  | Complete differential expression analysis | May 20 | 10 | DESeq2, edgeR, IQ-TREE |
 | **Phase 6: Final Processing and Presentation** | Summarize results and finalize wiki documentation | May 23 | 6 | GitHub Wiki |
@@ -89,8 +88,6 @@ Takes time, but uses many cores efficiently.
 
 
 # Data Overview
-
-● Nanopore long reads for assembly of chromosome 3
 
 ● Illumina short reads for polishing the assembled sequence
 
@@ -101,9 +98,7 @@ Takes time, but uses many cores efficiently.
 
 # Data Management
 
-The project is organized into separate folders: analyses, code, data and documentation. Raw data, trimmed data and metadata are stored in the data/ folder, each analysis step has its own subfolder in analyses/, and scripts are stored in code/.
-
-![structure](https://drive.google.com/file/d/13hiOoLI1nZFLFfq-TKEyR81cY3j09GOG/view?usp=sharing)
+The project is organized into separate folders: code and data. Raw data, processed data and metadata are stored in the data/ folder. Scripts are stored in code/.
 
 
 
