@@ -75,10 +75,20 @@ The raw assembly with Flye produced 48 contigs, so it needs polishing or scaffol
 
 _8.​ What are “contigs”, “unitigs” and “scaffolds”?_
 
-Contigs are continuous sequences built from overlapping reads; they can be composed of one or more unitigs. Unitigs are high-confidence contigs assembled from unambiguous overlaps with no conflicting paths. Scaffolds are sets of contigs ordered and oriented using linking information like Hi-C reads, often containing gaps.
+Contigs are continuous sequences of DNA assembled from overlapping sequencing reads. They represent regions where the assembler is confident about the sequence with no gaps. They can be composed of one or more unitigs.
+
+Unitigs are the smallest type of contig built during assembly, representing unambiguous paths in the assembly graph—before resolving repeats or branching paths. They are used as building blocks for larger contigs.
+
+Scaffolds are larger sequences that may connect multiple contigs using additional information (like read pairing or Hi-C data). They often include gaps (usually represented as Ns) where the sequence is not fully known, but the order and orientation of contigs are inferred.
+
+
+***
 
 _9.​ Do you expect the same result between different assemblers, for the same data?_
-No, different assemblers use different algorithms and strategies, so results can vary. Even with the same data, they may produce different numbers of contigs, lengths, and levels of continuity. For example, Flye and Canu both use an overlap-layout-consensus (OLC) approach designed for long reads, but they differ in steps like alignment methods, scoring systems, and error correction, which can lead to distinct assembly outcomes.
+
+No. Different assemblers use different algorithms and strategies to handle overlaps, errors, and repeats. As a result, they can produce assemblies with differences in: Number of contigs, N50 and contig lengths, Completeness and fragmentation, accuracy and error rates. Some assemblers may perform better with long reads (e.g. Flye, Canu), while others are optimized for short reads or hybrid assemblies. The quality of the result also depends on the settings and parameters used.
+
+***
 
 _10.​What does it mean that coverage of a genome is 98% at depth of 40X?_
 It means 98% of the genome has been sequenced to a depth of at least 40x, meaning that, on average, each base was covered by 40 reads. The remaining part of the genome has lower or no coverage, or is missing due to gaps or difficult regions.
