@@ -216,10 +216,14 @@ Functional annotation involves assigning biological meaning to the predicted gen
 
 ##  MA plot of gene expression changes under heat stress
 
+The MA plot displays gene expression changes under heat stress. Most genes show minimal fold change (yellow), while subsets are clearly upregulated (blue) or downregulated (red). This indicates a distinct transcriptional response to heat stress, with certain genes likely playing roles in adaptation.
+
 ![Image](https://github.com/user-attachments/assets/ed5c6eb1-ed0e-4a6c-a940-a07a11184361)
 
 
 ## Volcano plot with significant genes
+
+This volcano plot illustrates genes that respond significantly to heat stress, based on expression magnitude and statistical confidence. Upregulated genes appear on the right side of the plot, while downregulated genes are on the left. Genes with an absolute log2 fold change greater than 1 and a false discovery rate (FDR) below 0.1 are marked as significantly differentially expressed. The vertical position of each point reflects the significance level, with higher values corresponding to lower adjusted p-values (−log10 scale). The roughly symmetrical distribution suggests that heat stress triggers both upregulation and downregulation across the transcriptome. The top ten genes showing the strongest upregulation and downregulation are labeled for easy identification.
 
 ![Image](https://github.com/user-attachments/assets/33779d60-a623-4dd0-91c8-5f42e6761141)
 
