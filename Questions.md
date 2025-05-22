@@ -2,11 +2,20 @@
 
 _1.​ What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?_
 
+Each read in a FASTQ file is represented using four lines:
+* @ followed by the sequence identifier (and optionally, additional info)
+* The raw nucleotide sequence (A, T, C, G, or N)
+* Starts with + and may be followed by the same identifier as line 1 (optional)
+* ASCII-encoded quality scores for each base in the sequence (same length as line 2)
+
+
+
 _2.​ What is read preprocessing?_
 
 Read preprocessing is the step where adapters and low-quality base-calls are removed from sequencing reads with tools like Trimmomatic. It is necessary to avoid errors and improve data quality. The quality can be checked using FastQC.
 
 _3.​ What parameters are of interest when looking into read quality?_
+
 Key read quality parameters: per base quality shows how confident the sequencer is about each base at every position; per sequence quality gives an overall quality score for each read; adapter content checks for any remaining adapter sequences that should have been removed; base composition helps detect imbalances in A, T, G, and C at each position; GC content compares the read’s GC proportion to what is expected for the organism; duplication levels indicate how often the same sequence appears; and overrepresented sequences detect reads that appear too often and may come from contaminants or artifacts.
 
 **Genome and Metagenome Assembly**
