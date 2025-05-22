@@ -102,7 +102,8 @@ Based on `flye.log`:
 	Scaffolds:	0
 
 	Mean coverage:	577
-## QUat evaluation
+
+## QUAST evaluation
 
 QUAST was used on the raw unpolished assembly to evaluate its structural quality before polishing.
 
@@ -110,7 +111,9 @@ QUAST was used on the raw unpolished assembly to evaluate its structural quality
 
 # Assembly polishing
 
+
 # Assembly scaffolding (additional analysis)
+
 
 # Assembly masking
 
@@ -121,3 +124,6 @@ QUAST was used on the raw unpolished assembly to evaluate its structural quality
 # Differential expression analysis
 
 # Merqury (additional analysis)
+
+![Image](https://github.com/user-attachments/assets/027a469b-21a7-4a1e-8c7b-b4e2794eaf9c)
+![Image](https://github.com/user-attachments/assets/16133d0e-6482-45d0-b81a-491d4001e46a)
