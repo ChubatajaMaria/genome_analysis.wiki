@@ -21,18 +21,23 @@ The per-base sequence quality for both R1 and R2 reads is consistently high and 
 
 > ### Per sequence GC content
 ![R1](https://github.com/user-attachments/assets/93d339d4-6df6-405d-9506-16b862fe0677)
-
 ![R2](https://github.com/user-attachments/assets/ab24a15d-f1db-40e1-aafe-83c5b6b6dbbe)
 
-> ### FDVDFBVDGBFGFG
+> ### Per base N content 
+![r1](https://github.com/user-attachments/assets/33263b40-d39c-4bda-901d-9a69859bb11d)
+![r2](https://github.com/user-attachments/assets/9537893d-fa0d-4fe2-be4a-7610e40b4500)
 
-![R1](https://github.com/user-attachments/assets/8364c455-21e5-4ce2-b077-ddb939decc41)
+> ### Sequence Duplication Levels
+![R1](https://github.com/user-attachments/assets/ab21c142-1051-4c81-9f97-63ae748e9435)
+![R2](https://github.com/user-attachments/assets/ca760615-5dae-4be9-8013-dca527093239)
 
-![R2](https://github.com/user-attachments/assets/1732d5e4-7673-4a66-ad9a-df24f0b889c3)
 
 > ### Sequence length distribution 
 ![R1](https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470)
 ![IR2](https://github.com/user-attachments/assets/6e620056-75f6-4212-8f79-5eee20fff889)
+
+
+> ### No overrepresented sequences_**!!!**_
 
 ## Trimming
 
