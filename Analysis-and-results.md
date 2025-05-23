@@ -207,6 +207,7 @@ The low BUSCO completeness shows that the genome is likely missing many genes
 
 # Assembly scaffolding (additional analysis)
 
+<img width="1074" alt="HiC" src="https://github.com/user-attachments/assets/1a73cd61-b7bf-4e09-993d-d1fcba7470c2" />
 
 # Assembly masking
 Before predicting genes, repetitive DNA and low-complexity regions are masked to avoid false positives during annotation. RepeatMasker was used to identify and mask these regions.
