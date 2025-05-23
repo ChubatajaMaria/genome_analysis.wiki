@@ -512,12 +512,25 @@ This volcano plot illustrates genes that respond significantly to heat stress, b
 
 <img width="727" alt="Снимок экрана 2025-05-23 в 01 31 43" src="https://github.com/user-attachments/assets/3d5e9595-5d2f-4f68-bf1a-0e1bb7b11a27" />
 
+## Heat map
+
+This heatmap shows the normalized expression profiles of the top 20 differentially expressed genes—specifically, the 10 most upregulated and 10 most downregulated—in response to heat stress.
+
+![Image](https://github.com/user-attachments/assets/5af9b69e-8c07-4820-9c3b-05d6632b45e5)
+
+The top 10 upregulated genes exhibit z-score values around +1.0 in heat-treated samples and -1.0 in control samples, indicating strong induction under heat stress.
+Conversely, the top 10 downregulated genes show z-scores of approximately +1.0 in control samples and drop to about -1.0 in heat-treated samples, reflecting substantial repression.
+
+Hierarchical clustering grouped all 3 control samples and all 3 heat-treated samples into distinct branches, confirming consistent gene expression patterns within treatment groups.
 
 # Assembly with Canu (additional analysis)
 
 Canu is a de novo whole-genome shotgun assembler optimized for long-read sequencing data. It was used as a supplementary approach to support the primary Flye assembly. Parameters were adjusted to ensure compatibility with the read quality and compute environment.
 
 [Link to the code](https://github.com/ChubatajaMaria/genome_analysis/blob/main/code/canu.sh)
+Genes at the top show higher expression in Control samples and lower in Treatment (blue in Treatment).
+
+Genes at the bottom show higher expression in Treatment samples (red in Treatment), suggesting they are upregulated due to the treatment (likely heat stress, based on the sample labels).
 
 # Merqury (unfinished additional analysis)
 
