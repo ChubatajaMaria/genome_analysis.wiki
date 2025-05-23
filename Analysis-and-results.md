@@ -516,6 +516,7 @@ This volcano plot illustrates genes that respond significantly to heat stress, b
 
 Canu is a de novo whole-genome shotgun assembler optimized for long-read sequencing data. It was used as a supplementary approach to support the primary Flye assembly. Parameters were adjusted to ensure compatibility with the read quality and compute environment.
 
+[Link to the code](https://github.com/ChubatajaMaria/genome_analysis/blob/main/code/canu.sh)
 
 # Merqury (unfinished additional analysis)
 
