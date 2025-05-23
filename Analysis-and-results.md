@@ -262,8 +262,8 @@ This high-quality structural annotation provides a comprehensive gene catalog su
 
 # Functional annotation
 
-Functional annotation involves assigning biological meaning to the predicted genes—such as identifying their roles, pathways, or protein families. Tools like EggNOGmapper use orthology-based methods to annotate genes with known functions from reference databases
-he functional annotation of N. japonicum proteins using eggNOG-mapper revealed high-quality annotations for the majority of predicted proteins. Out of 1,754 total proteins analyzed, 92.9% received functional descriptions, indicating excellent annotation coverage. The analysis shows that 93.7% of matches have high confidence (e-value < 1e-10), demonstrating reliable homology-based annotations.
+Functional annotation involves assigning biological meaning to the predicted genes—such as identifying their roles, pathways, or protein families. Tools like EggNOGmapper use orthology-based methods to annotate genes with known functions from reference databases. Out of 1,754 total proteins analyzed, 92.9% received functional descriptions, indicating excellent annotation coverage. The analysis shows that 93.7% of matches have high confidence (e-value < 1e-10), demonstrating reliable homology-based annotations.
+
 Annotation Coverage Statistics
 <table>
 <tr>
@@ -315,7 +315,7 @@ Annotation Coverage Statistics
 <td>Carbohydrate-active enzymes</td>
 </tr>
 </table>
-Key Findings: The annotation pipeline achieved excellent coverage for general functional descriptions (92.9%) and domain classifications (90.1%). Pathway-specific annotations showed moderate coverage with KEGG (51.5%) and GO terms (39.7%), while specialized enzyme classifications were less abundant but still substantial for EC numbers (21.2%). The low CAZy coverage (2.6%) suggests limited carbohydrate-processing capabilities in this organism.
+The annotation pipeline achieved excellent coverage for general functional descriptions (92.9%) and domain classifications (90.1%). Pathway-specific annotations showed moderate coverage with KEGG (51.5%) and GO terms (39.7%), while specialized enzyme classifications were less abundant but still substantial for EC numbers (21.2%). The low CAZy coverage (2.6%) suggests limited carbohydrate-processing capabilities in this organism.
 Annotation Quality Assessment
 <table>
 <tr>
@@ -413,7 +413,7 @@ COG Functional Categories (Top 10)
 <td>Lipid transport and metabolism</td>
 </tr>
 </table>
-Functional Profile: The COG analysis reveals that N. japonicum has a substantial proportion of proteins with unknown function (28.6%), which is typical for non-model organisms. The organism shows strong representation in protein quality control systems (9.3% in category O) and transcriptional regulation (7.8% in category K), suggesting complex regulatory mechanisms. Signal transduction pathways are also well-represented (7.5%), indicating sophisticated environmental sensing capabilities.
+The COG analysis reveals that N. japonicum has a substantial proportion of proteins with unknown function (28.6%), which is typical for non-model organisms. The organism shows strong representation in protein quality control systems (9.3% in category O) and transcriptional regulation (7.8% in category K), suggesting complex regulatory mechanisms. Signal transduction pathways are also well-represented (7.5%), indicating sophisticated environmental sensing capabilities.
 
 # Differential expression analysis
 
