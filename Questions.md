@@ -244,11 +244,14 @@ SAM files are text-based files that store sequence alignment information, includ
 
 _26.​What percentage of your reads map back to your contigs? Why do you think that is?_
 
-The mapping rates were 9.40%, 8.46%, and 8.55% for the control replicates, and 8.85%, 8.71%, and 9.40% for the heat-treated samples. The low percentages are expected considering that the reference assembly represents only a small portion of the genome, chromosome 3, and the RNA-seq dataset likely includes transcripts from genes not present in the assembly.
+Based on the alignment logs, only about 8-9% of the RNA-seq reads map back to the assembled contigs (9.40% and 8.46% overall alignment rates for the two samples shown). This low mapping rate is likely because the assembled genome is incomplete - many genes and genomic regions are missing from the contigs, so the RNA transcripts from those regions cannot find matching sequences to align to. 
+
 
 _27.​What do you interpret from your read coverage differences across the genome?_
 
 The read coverage varies across the assembled chromosome. Several contigs, such as contig_10_pilon, contig_11_pilon, contig_17_pilon, contig_25_pilon, and contig_69_pilon, show high coverage and mean depth, indicating regions with strong transcriptional activity. Other contigs show low or no coverage, suggesting limited or no expression across the dataset. Since only chromosome 3 was assembled and used as the reference, the coverage differences reflect variation in transcriptional activity along this chromosome, rather than across the entire genome.
+
+***
 
 _28.​Do you see big differences between replicates?_
 
