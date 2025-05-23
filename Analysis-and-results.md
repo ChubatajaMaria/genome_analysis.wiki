@@ -257,7 +257,7 @@ Quality Assessment
 </table>
 The annotation shows excellent quality with over 99% complete gene models and proper start/stop codon identification.
 
-Conclusion
+
 This high-quality structural annotation provides a comprehensive gene catalog suitable for functional analysis and comparative studies. The BRAKER-AGAT pipeline produced biologically realistic gene structures with excellent completeness.
 
 # Functional annotation
