@@ -247,6 +247,8 @@ _26.​What percentage of your reads map back to your contigs? Why do you think 
 Based on the alignment logs, only about 8-9% of the RNA-seq reads map back to the assembled contigs (9.40% and 8.46% overall alignment rates for the two samples shown). This low mapping rate is likely because the assembled genome is incomplete - many genes and genomic regions are missing from the contigs, so the RNA transcripts from those regions cannot find matching sequences to align to. 
 
 
+***
+
 _27.​What do you interpret from your read coverage differences across the genome?_
 
 The read coverage varies across the assembled chromosome. Several contigs, such as contig_10_pilon, contig_11_pilon, contig_17_pilon, contig_25_pilon, and contig_69_pilon, show high coverage and mean depth, indicating regions with strong transcriptional activity. Other contigs show low or no coverage, suggesting limited or no expression across the dataset. Since only chromosome 3 was assembled and used as the reference, the coverage differences reflect variation in transcriptional activity along this chromosome, rather than across the entire genome.
@@ -255,7 +257,10 @@ The read coverage varies across the assembled chromosome. Several contigs, such 
 
 _28.​Do you see big differences between replicates?_
 
-Within each condition, replicates show overall consistent coverage. Control samples range from 22.42× to 24.14×, while heat-treated samples range from 21.19× to 28.73×. The higher value in Heat_treated_42_12h_3 may reflect technical variation or a biological effect, but the differences are not large enough to indicate major inconsistencies between replicates.
+Replicates within each condition display generally consistent coverage levels. Heat-treated samples range from 21.19× to 28.73×,while control samples show coverage ranging from 22.42× to 24.14×.
+The variation across samples is relatively minor and does not suggest significant inconsistencies among replicates.
+
+***
 
 ### Read counting
 
