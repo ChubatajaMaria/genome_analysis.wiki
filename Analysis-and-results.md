@@ -517,3 +517,5 @@ This volcano plot illustrates genes that respond significantly to heat stress, b
 ![Image](https://github.com/user-attachments/assets/027a469b-21a7-4a1e-8c7b-b4e2794eaf9c)
 
 ![Image](https://github.com/user-attachments/assets/16133d0e-6482-45d0-b81a-491d4001e46a)
+
+# Assembly with Canu (additional analysis)
