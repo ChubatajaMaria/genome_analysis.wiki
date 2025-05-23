@@ -209,6 +209,71 @@ The low BUSCO completeness shows that the genome is likely missing many genes
 
 <img width="1074" alt="HiC" src="https://github.com/user-attachments/assets/1a73cd61-b7bf-4e09-993d-d1fcba7470c2" />
 
+<h3>🔍 Comparison: Scaffolded vs. Unpolished Assembly</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Metric</th>
+      <th>Unpolished</th>
+      <th>Scaffolded</th>
+      <th>Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong># of contigs</strong></td>
+      <td>45</td>
+      <td>37</td>
+      <td>Improved continuity; fewer fragments</td>
+    </tr>
+    <tr>
+      <td><strong>Largest contig</strong></td>
+      <td>4,646,254 bp</td>
+      <td>15,960,209 bp</td>
+      <td>Major improvement; large scaffold formed</td>
+    </tr>
+    <tr>
+      <td><strong>Total length</strong></td>
+      <td>16,925,676 bp</td>
+      <td>16,958,858 bp</td>
+      <td>Slight increase; consistent genome size</td>
+    </tr>
+    <tr>
+      <td><strong>GC content</strong></td>
+      <td>42.09%</td>
+      <td>41.92%</td>
+      <td>Slightly lower after polishing</td>
+    </tr>
+    <tr>
+      <td><strong>N50</strong></td>
+      <td>2,068,996 bp</td>
+      <td>15,960,209 bp</td>
+      <td>Greatly improved contiguity</td>
+    </tr>
+    <tr>
+      <td><strong>L50</strong></td>
+      <td>3</td>
+      <td>1</td>
+      <td>Half of genome in 1 scaffold</td>
+    </tr>
+    <tr>
+      <td><strong># contigs ≥ 50kb</strong></td>
+      <td>17</td>
+      <td>7</td>
+      <td>Fewer but longer contigs</td>
+    </tr>
+    <tr>
+      <td><strong># N’s per 100 kbp</strong></td>
+      <td>0.00</td>
+      <td>7.08</td>
+      <td>Gaps introduced during scaffolding</td>
+    </tr>
+  </tbody>
+</table>
+
+After scaffolding, the assembly showed a clear improvement in structure. The number of contigs decreased from 45 to 37, and the largest contig grew from 4.6 Mb to almost 16 Mb. N50 also increased significantly, meaning the genome is now much more continuous. Although some gaps were introduced (seen as Ns), this is expected in scaffolding. Overall, the scaffolded assembly represents a more complete and organized version of the genome.
+
 # Assembly masking
 Before predicting genes, repetitive DNA and low-complexity regions are masked to avoid false positives during annotation. RepeatMasker was used to identify and mask these regions.
 
