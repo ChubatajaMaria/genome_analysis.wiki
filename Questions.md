@@ -195,7 +195,13 @@ Functional annotation is harder in eukaryotic genomes because their genes are mo
 
 _21.​ How can you evaluate the quality of the obtained functional annotation?_
 
-The quality of the functional annotation can be evaluated by looking at the strength of the homology evidence, which is reflected by low e-values to seed orthologs and GO terms based on experimental evidence. It can also be assessed by the proportion of annotated proteins, meaning how many obtained at least one annotation, and by how specific the assigned functions are. For example, whether a protein is linked to a defined pathway or just labeled as “function unknown”. A good annotation shows strong matches, high coverage, and clear functional terms.
+The quality of functional annotation can be evaluated by several complementary criteria. First, examine the strength of homology evidence, such as low e-values and high similarity scores, which indicate reliable matches to known proteins or domains. It is also essential to consider the evidence level of associated Gene Ontology (GO) terms, giving preference to those based on experimental validation rather than computational prediction.
+
+Second, assess the coverage of annotation by measuring the proportion of proteins that received at least one functional label. Tools like Prokka or EggNOGmapper, as recommended in the manual, should ideally annotate most coding sequences with meaningful descriptions.
+
+Third, evaluate the specificity of functional terms—annotations like "heat shock protein 70" or "WRKY transcription factor" are more informative than general labels such as "unknown function" or "hypothetical protein." High-quality annotations also link genes to defined pathways, which can be verified through pathway enrichment analysis or mapping to KEGG or Reactome databases.
+
+Lastly, the manual encourages critical evaluation of annotation tools, acknowledging that automatic pipelines might introduce errors and may benefit from manual curation or comparison with literature. Overall, a strong annotation is characterized by accurate matches, broad gene coverage, and biologically informative terms.
 
 ***
 
