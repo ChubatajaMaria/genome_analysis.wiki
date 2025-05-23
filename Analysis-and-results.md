@@ -521,6 +521,8 @@ Canu is a de novo whole-genome shotgun assembler optimized for long-read sequenc
 
 MerquryFK is a reference-free genome assembly evaluation tool that utilizes the FastK k-mer counting suite to assess assembly quality and completeness. By comparing k-mers from high-accuracy sequencing reads to those in the assembly, it estimates consensus quality (QV) and identifies potential errors. This approach provides an efficient means to validate assemblies without relying on a reference genome.
 
+[Link to the code](https://github.com/ChubatajaMaria/genome_analysis/blob/main/code/Merqury.sh)
+
 ![Image](https://github.com/user-attachments/assets/027a469b-21a7-4a1e-8c7b-b4e2794eaf9c)
 
 ![Image](https://github.com/user-attachments/assets/16133d0e-6482-45d0-b81a-491d4001e46a)
