@@ -271,11 +271,15 @@ The lower number of detected genes is mainly explained by project limitations. T
 
 Despite these limitations, the observed expression pattern agrees with the published results. Stress-related genes show higher expression in heat-treated samples, while regulatory and transporter genes are more expressed in controls. This reflects a real transcriptional response to heat stress, even within the reduced scope of this dataset.
 
+***
+
 _32.​How do the different samples and replicates cluster together?_
 
-PCA GRAPH
+![Image](https://github.com/user-attachments/assets/584d4475-b5a0-4073-a65c-535ad67c6689)
 
-The principal component analysis (PCA) shows clear clustering by condition. Heat-treated samples group tightly together, indicating a consistent expression profile under heat stress. Control samples are more spread out, showing more variability among replicates. The main separation is along PC1, which explains 69% of the variance and reflects the transcriptional response to heat. PC2 explains 19% of the variance and mostly captures variation within the control group. This clustering pattern suggests a strong and coordinated expression response to the treatment.
+ There is a clear separation between the two groups: control and treatment.Control samples cluster on the left side of the plot. They are spread out along PC1, with some variation along PC2 as well. Heat-treated samples group tightly together, it can mean that they are consistent in theirexpression profile under heat stress. Principal Component 1 (PC1) explains 69% of the variance, which is a substantial portion. The clear separation along PC1 suggests that this component is the primary driver differentiating the two groups. PC2 explains 19% of the variance and shows some vertical spread, especially in the control group.
+
+***
 
 _33.​How did you sort your differential expression results? Why?_
 
