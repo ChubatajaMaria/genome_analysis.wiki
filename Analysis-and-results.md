@@ -39,6 +39,8 @@ The proportions of A, G, C,T are mostly remain stable across the read. Only the 
 
 > ### Per sequence GC content
 
+There is a single peak on the graph, centered around 40%. No major contamination or bias in GC content is present affecting either read.The data is typical and clean, supporting the reliability of downstream analyses.
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/93d339d4-6df6-405d-9506-16b862fe0677" alt="R1" width="400"/></td>
@@ -47,6 +49,7 @@ The proportions of A, G, C,T are mostly remain stable across the read. Only the 
 </table>
 
 > ### Per base N content 
+There are no ambiguous bases in the dataset, all lines show 0 %.
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/33263b40-d39c-4bda-901d-9a69859bb11d" alt="r1" width="400"/></td>
@@ -56,6 +59,9 @@ The proportions of A, G, C,T are mostly remain stable across the read. Only the 
 
 
 > ### Sequence length distribution 
+
+Based on this graph, we can determine where the data can be trimmed. Most reads are 150 bp long, and there are no reads shorter than 136 bp.
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/dc986427-8852-4b4d-b267-61b4b4123470" alt="R1" width="400"/></td>
@@ -64,6 +70,7 @@ The proportions of A, G, C,T are mostly remain stable across the read. Only the 
 </table>
 
 > ### Sequence Duplication Levels
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/ab21c142-1051-4c81-9f97-63ae748e9435" alt="R1" width="400"/></td>
@@ -76,7 +83,7 @@ The proportions of A, G, C,T are mostly remain stable across the read. Only the 
 **No overrepresented sequences**
 
 > ### Adapter content
-
+There are no adapters; because data was already cleaned.
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/71146fd7-645f-437b-b224-34a3d7370c7a" alt="r1" width="400"/></td>
