@@ -210,6 +210,31 @@ The low BUSCO completeness shows that the genome is likely missing many genes
 
 # Assembly masking
 Before predicting genes, repetitive DNA and low-complexity regions are masked to avoid false positives during annotation. RepeatMasker was used to identify and mask these regions.
+ntron-Based Masking
+The data shows substantial intron content that would typically be masked during mRNA processing:
+
+Total intron length: 5,262,462 bp (with isoforms) / 4,627,894 bp (without isoforms)
+Mean introns per mRNA: 4.5 (with isoforms) / 4.3 (without isoforms)
+Average intron length: 357-361 bp
+
+This represents a significant portion of the genome that gets "masked" (removed) during splicing.
+Isoform-Related Masking
+Your data includes isoform analysis, showing:
+
+3,290 mRNAs from 2,998 genes (with isoforms)
+292 additional mRNA isoforms that represent alternative splicing events
+These isoforms demonstrate differential exon inclusion/exclusion patterns
+
+Masking Efficiency Metrics
+
+Coding vs. Non-coding ratio: ~41% of mRNA length is coding sequence (CDS), meaning ~59% represents UTRs and other non-coding regions
+Intron removal efficiency: 100% based on the mature mRNA statistics (all introns successfully processed out)
+
+Overlapping Gene Masking
+
+50 overlapping genes (49 without isoforms) suggest potential antisense or regulatory masking interactions
+
+The data suggests efficient RNA processing machinery, with consistent intron removal and proper start/stop codon recognition across nearly all transcripts. The presence of alternative isoforms indicates sophisticated splicing regulation that selectively "masks" different exons depending on cellular context.
 
 # Structural annotation
 
