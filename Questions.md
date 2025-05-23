@@ -112,12 +112,13 @@ Number of contigs shows the fragmentation level of the assembly. N50 is the leng
 ***
 
 _13. ​How does your assembly compare with the reference assembly? What could have caused the differences?_
+
 <table border="1" cellpadding="5" cellspacing="0">
   <thead>
     <tr>
       <th>Metric</th>
       <th>Reference Assembly</th>
-      <th>Your Polished Assembly (1/3 Chromosome)</th>
+      <th>MyPolished Assembly </th>
     </tr>
   </thead>
   <tbody>
@@ -156,9 +157,14 @@ _13. ​How does your assembly compare with the reference assembly? What could h
 
 My assembly is based on one full chromosome, so it is naturally smaller than the whole-genome reference. It is more fragmented, with shorter contigs and a lower N50, likely due to the absence of scaffolding and advanced long-read sequencing used in the reference. Differences in assembly tools, sequencing depth, and repeat resolution may also explain the disparity. Still, the similar GC content suggests good base-level accuracy in my assembly.
 
+***
+
 _14.​ Do you think your assembly is better/worse than the public one?_
 
-I focused specifically on chromosome 3 for my assembly, which was more fragmented. In contrast, the public assembly had information about the entire genome and is more complete and contiguous, with higher BUSCO scores. I think, that public assembly is better, but my analusis still can provide interesting insights.
+I focused specifically on chromosome 3 for my assembly, which was more fragmented. In contrast, the public assembly had information about the entire genome and is more complete and contiguous. I think, that public assembly is better, but my analysis still can provide interesting insights.
+
+***
+
 
 ### Annotation
 
