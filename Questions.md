@@ -270,6 +270,8 @@ _30.​ What is the distribution of the counts per gene (plot a histogram of rea
 
 Most genes are expressed(between 100 and 10,000 counts), centered around a moderate count level, with some low or non-expressed genes. There are also many genes with very low counts (close to log10 = 0), which could be noise or very low expression. 
 
+***
+
 ### Expression analyses
 
 _31.​ If your expression results differ from those in the published article, why could it be?_
