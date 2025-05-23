@@ -198,12 +198,14 @@ To improve the accuracy of my genome assembly, I used Pilon to polish it with hi
 Polishing with Pilon made minor improvements to contiguity and accuracy. While the overall structure didn't change much, polishing is still important for base-level corrections, which matter for downstream analysis like annotation or variant detection.
 
 ## Busco results 
+The polished assembly was evaluated with help of BUSCO to compare it with the embryophyta_odb10 land plants database. That way biological completeness is assesed.
+
 <img width="885" alt="Image" src="https://github.com/user-attachments/assets/aede4c32-412a-4af9-9929-6b9ce7d28855" />
 
 Only 9.4% of expected single-copy genes were found in the assembly, which is very low for a eukaryotic genome.
 
 A very high 90.2% of BUSCOs are missing, 9.0% were single-copy and 0.4% were duplicated, 0.4% were fragmented.
-The low BUSCO completeness shows that the genome is likely missing many genes 
+The low BUSCO completeness shows that the genome is likely missing many genes that you can find in land plants.
 
 # Assembly scaffolding (additional analysis)
 
