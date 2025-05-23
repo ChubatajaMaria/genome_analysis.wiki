@@ -204,18 +204,43 @@ The quality of the functional annotation can be evaluated by looking at the stre
 
 _22.​What available variants of Blast+ are out there and what type of query/database do they use?_
 
-BLAST+ includes several variants based on the type of query and database. blastn compares nucleotide to nucleotide, blastp protein to protein, blastx translates nucleotide to search proteins, tblastn uses protein to search translated nucleotide databases, and tblastx translates both. rpsblast and rpstblastn search conserved domain databases using protein or nucleotide input, respectively.
+
+BLAST+ includes several tools tailored to different query/database types:
+
+* blastn: Nucleotide vs. nucleotide
+
+* blastp: Protein vs. protein
+
+* blastx: Translated nucleotide vs. protein
+
+* tblastn: Protein vs. translated nucleotide
+
+* tblastx: Translated nucleotide vs. translated nucleotide
+
+* psiblast: Iterative protein vs. protein (profile-based)
+
+* megablast: Fast nucleotide vs. nucleotide (for highly similar sequences)
+
+* rpsblast / rpstblastn: Protein or nucleotide vs. conserved domain database
+
+
+***
+
 
 _23. ​How relevant is the output format that you choose?_
 
-The output format is relevant because it affects how the results are used. Human-readable formats are easier to check manually but are not useful for automated analysis. Formats like tabular or XML are harder to read but are structured and better suited for downstream processing. The right format depends on the goal, whether the results are meant to be reviewed by a person or used in a pipeline.
+There are different kinds of output formats.The text is human-readable and good for quick inspection. If you need to save output for later format of an archieve is the best. Tabular, XML and JSON formats(for web) necessary if we need to analyze dat , because of their informativs structure.
+
+***
+
 
 ### Mapping
 
 _25. ​What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?_
 
-SAM files are plain-text alignment files showing how sequencing reads map to a reference genome. They include info like read names, alignment positions, quality scores, and CIGAR strings.
-BAM files are their binary, compressed version. We use BAM instead of SAM because they take up less space, are faster to process, can be indexed for quick access, and are better supported by bioinformatics tools.
+SAM files are text-based files that store sequence alignment information, including read names, positions, and mapping quality. BAM files are the compressed, binary version of SAM files, containing the same data. Because BAM files are smaller and faster to process, they are more efficient for storage and analysis. This is why BAM is preferred over SAM in most workflows.
+
+***
 
 _26.​What percentage of your reads map back to your contigs? Why do you think that is?_
 
