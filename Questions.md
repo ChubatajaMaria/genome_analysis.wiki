@@ -272,17 +272,15 @@ Most genes are expressed(between 100 and 10,000 counts), centered around a moder
 
 ### Expression analyses
 
-_31.​If your expression results differ from those in the published article, why could it be?_
+_31.​ If your expression results differ from those in the published article, why could it be?_
 
-Compared to the published results by Zhou et al. (2023), this analysis identified fewer differentially expressed genes. A total of 820 genes were significantly regulated (FDR < 0.1), including 287 upregulated and 335 downregulated genes, whereas the original study reported 2,363 DE genes, with over 1,200 upregulated and more than 1,100 downregulated. Still, both analyses highlighted similar gene families, including heat shock proteins, ABC transporters, transcription factors, and other stress-related proteins.
+Compared to the study by Zhou et al. (2023), this analysis identified fewer differentially expressed (DE) genes. A total of 820 genes were significantly regulated (FDR < 0.1), including 287 upregulated and 335 downregulated genes, whereas the original study reported 2,363 DE genes—over 1,200 upregulated and more than 1,100 downregulated. Despite this difference in scale, both analyses consistently highlighted similar gene families, such as heat shock proteins, ABC transporters, transcription factors, and other stress-related proteins. The smaller number of DE genes detected in this analysis can largely be attributed to project-specific limitations: only chromosome 3 was used as a reference, which excluded many transcripts from other genomic regions. Furthermore, the annotation generated using eggNOG-mapper may be less complete than the curated reference annotation applied in the original publication, and lower mapping rates with fewer assigned reads reduced the sensitivity of differential expression detection.
 
-The lower number of detected genes is mainly explained by project limitations. This analysis used only chromosome 3 as reference, excluding transcripts from other genomic regions. The annotation generated with eggNOG-mapper may be less complete than the reference annotation used in the original study. Lower mapping rates and fewer assigned reads also reduced the sensitivity of the differential expression analysis.
-
-Despite these limitations, the observed expression pattern agrees with the published results. Stress-related genes show higher expression in heat-treated samples, while regulatory and transporter genes are more expressed in controls. This reflects a real transcriptional response to heat stress, even within the reduced scope of this dataset.
+Nevertheless, the expression patterns observed here closely reflect those reported by Zhou et al. Stress-response genes, including heat shock proteins, were upregulated in heat-treated samples, while transporter and regulatory genes showed higher expression in controls. These findings support a clear transcriptional response to heat stress, confirming the biological relevance of the results despite the narrower scope of this dataset.
 
 ***
 
-_32.​How do the different samples and replicates cluster together?_
+_32.​ How do the different samples and replicates cluster together?_
 
 ![Image](https://github.com/user-attachments/assets/584d4475-b5a0-4073-a65c-535ad67c6689)
 
@@ -290,14 +288,14 @@ _32.​How do the different samples and replicates cluster together?_
 
 ***
 
-_33.​How did you sort your differential expression results? Why?_
+_33. ​How did you sort your differential expression results? Why?_
 
 To identify the most reliably regulated genes, differential expression results were filtered and ranked by statistical confidence. Genes were considered significantly differentially expressed if they had a false discovery rate (FDR) below 0.1 and an absolute log₂ fold change greater than 1. Among these, the top 10 upregulated and top 10 downregulated genes were selected based on the lowest adjusted p-values. This method ensures that the highlighted genes are both strongly regulated and statistically robust, minimizing the risk of false positives. The same criteria were applied for result table generation and visualizations.
 
 ***
 
 
-_34.​Do you need a normalization step? What would you normalize against? Does DESeq do it?_
+_34.​ Do you need a normalization step? What would you normalize against? Does DESeq do it?_
 
 Normalization is essential to correct for differences in sequencing depth and RNA composition between samples. Without normalization, observed changes in read counts might result from technical variability instead of true biological differences. DESeq2 handles normalization automatically using the estimateSizeFactors method, which assumes that most genes are not differentially expressed. This approach scales the counts accordingly, allowing for accurate comparison of gene expression across samples.
 
