@@ -263,6 +263,157 @@ This high-quality structural annotation provides a comprehensive gene catalog su
 # Functional annotation
 
 Functional annotation involves assigning biological meaning to the predicted genes—such as identifying their roles, pathways, or protein families. Tools like EggNOGmapper use orthology-based methods to annotate genes with known functions from reference databases
+he functional annotation of N. japonicum proteins using eggNOG-mapper revealed high-quality annotations for the majority of predicted proteins. Out of 1,754 total proteins analyzed, 92.9% received functional descriptions, indicating excellent annotation coverage. The analysis shows that 93.7% of matches have high confidence (e-value < 1e-10), demonstrating reliable homology-based annotations.
+Annotation Coverage Statistics
+<table>
+<tr>
+<th>Annotation Type</th>
+<th>Count</th>
+<th>Percentage</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><strong>Functional Description</strong></td>
+<td>1,630</td>
+<td><strong>92.9%</strong></td>
+<td>Proteins with functional descriptions</td>
+</tr>
+<tr>
+<td><strong>COG Categories</strong></td>
+<td>1,630</td>
+<td><strong>92.9%</strong></td>
+<td>Clusters of Orthologous Groups classification</td>
+</tr>
+<tr>
+<td><strong>PFAM Domains</strong></td>
+<td>1,581</td>
+<td><strong>90.1%</strong></td>
+<td>Protein family domain annotations</td>
+</tr>
+<tr>
+<td><strong>KEGG Orthology</strong></td>
+<td>903</td>
+<td><strong>51.5%</strong></td>
+<td>KEGG pathway and enzyme annotations</td>
+</tr>
+<tr>
+<td><strong>Gene Ontology</strong></td>
+<td>696</td>
+<td><strong>39.7%</strong></td>
+<td>GO terms for biological processes, functions, locations</td>
+</tr>
+<tr>
+<td><strong>Enzyme Commission</strong></td>
+<td>372</td>
+<td><strong>21.2%</strong></td>
+<td>Enzyme classification numbers</td>
+</tr>
+<tr>
+<td><strong>CAZy Families</strong></td>
+<td>46</td>
+<td><strong>2.6%</strong></td>
+<td>Carbohydrate-active enzymes</td>
+</tr>
+</table>
+Key Findings: The annotation pipeline achieved excellent coverage for general functional descriptions (92.9%) and domain classifications (90.1%). Pathway-specific annotations showed moderate coverage with KEGG (51.5%) and GO terms (39.7%), while specialized enzyme classifications were less abundant but still substantial for EC numbers (21.2%). The low CAZy coverage (2.6%) suggests limited carbohydrate-processing capabilities in this organism.
+Annotation Quality Assessment
+<table>
+<tr>
+<th>Confidence Level</th>
+<th>E-value Range</th>
+<th>Count</th>
+<th>Percentage</th>
+</tr>
+<tr>
+<td><strong>High Confidence</strong></td>
+<td>< 1e-10</td>
+<td>1,640</td>
+<td><strong>93.7%</strong></td>
+</tr>
+<tr>
+<td><strong>Medium Confidence</strong></td>
+<td>1e-10 to 1e-5</td>
+<td>61</td>
+<td><strong>3.5%</strong></td>
+</tr>
+<tr>
+<td><strong>Low Confidence</strong></td>
+<td>≥ 1e-5</td>
+<td>50</td>
+<td><strong>2.9%</strong></td>
+</tr>
+</table>
+Quality Assessment: The overwhelming majority of annotations (93.7%) show high confidence with very low e-values, indicating strong evolutionary conservation and reliable functional predictions. Only 2.9% of annotations fall into the low confidence category, suggesting the annotation pipeline successfully identified genuine homologs.
+COG Functional Categories (Top 10)
+<table>
+<tr>
+<th>COG</th>
+<th>Count</th>
+<th>%</th>
+<th>Functional Category</th>
+</tr>
+<tr>
+<td><strong>S</strong></td>
+<td>502</td>
+<td><strong>28.6%</strong></td>
+<td>Function unknown</td>
+</tr>
+<tr>
+<td><strong>O</strong></td>
+<td>163</td>
+<td><strong>9.3%</strong></td>
+<td>Post-translational modification, protein turnover, chaperones</td>
+</tr>
+<tr>
+<td><strong>K</strong></td>
+<td>136</td>
+<td><strong>7.8%</strong></td>
+<td>Transcription</td>
+</tr>
+<tr>
+<td><strong>T</strong></td>
+<td>131</td>
+<td><strong>7.5%</strong></td>
+<td>Signal transduction mechanisms</td>
+</tr>
+<tr>
+<td><strong>G</strong></td>
+<td>92</td>
+<td><strong>5.2%</strong></td>
+<td>Carbohydrate transport and metabolism</td>
+</tr>
+<tr>
+<td><strong>L</strong></td>
+<td>80</td>
+<td><strong>4.6%</strong></td>
+<td>Replication, recombination and repair</td>
+</tr>
+<tr>
+<td><strong>J</strong></td>
+<td>77</td>
+<td><strong>4.4%</strong></td>
+<td>Translation, ribosomal structure and biogenesis</td>
+</tr>
+<tr>
+<td><strong>U</strong></td>
+<td>71</td>
+<td><strong>4.0%</strong></td>
+<td>Intracellular trafficking, secretion, vesicular transport</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>64</td>
+<td><strong>3.6%</strong></td>
+<td>Energy production and conversion</td>
+</tr>
+<tr>
+<td><strong>I</strong></td>
+<td>59</td>
+<td><strong>3.4%</strong></td>
+<td>Lipid transport and metabolism</td>
+</tr>
+</table>
+Functional Profile: The COG analysis reveals that N. japonicum has a substantial proportion of proteins with unknown function (28.6%), which is typical for non-model organisms. The organism shows strong representation in protein quality control systems (9.3% in category O) and transcriptional regulation (7.8% in category K), suggesting complex regulatory mechanisms. Signal transduction pathways are also well-represented (7.5%), indicating sophisticated environmental sensing capabilities.
 
 # Differential expression analysis
 
