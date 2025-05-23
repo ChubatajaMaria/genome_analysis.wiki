@@ -284,11 +284,14 @@ _32.​How do the different samples and replicates cluster together?_
 
 _33.​How did you sort your differential expression results? Why?_
 
-The differential expression results were sorted based on adjusted p-value to prioritize genes with the strongest statistical support. Genes with an FDR less than 0.1 and an absolute log2FoldChange above 1 were considered significantly regulated. From this set, the top 10 up- and downregulated genes were selected by ordering them by adjusted p-value. This sorting ensures that the reported genes are not only differentially regulated but also reliably detected, reducing the chance of false positives. This approach was used consistently for plotting and for generating the result tables.
+To identify the most reliably regulated genes, differential expression results were filtered and ranked by statistical confidence. Genes were considered significantly differentially expressed if they had a false discovery rate (FDR) below 0.1 and an absolute log₂ fold change greater than 1. Among these, the top 10 upregulated and top 10 downregulated genes were selected based on the lowest adjusted p-values. This method ensures that the highlighted genes are both strongly regulated and statistically robust, minimizing the risk of false positives. The same criteria were applied for result table generation and visualizations.
+
+***
+
 
 _34.​Do you need a normalization step? What would you normalize against? Does DESeq do it?_
 
-Yes, a normalization step is needed to account for differences in sequencing depth and RNA composition across samples. Without it, differences in read counts could reflect technical variation rather than true biological differences. DESeq2 performs this step internally using tthe estimateSizeFactors method, which adjusts counts assuming most genes are not differentially expressed. This makes expression values comparable across samples for differential analysis.
+Normalization is essential to correct for differences in sequencing depth and RNA composition between samples. Without normalization, observed changes in read counts might result from technical variability instead of true biological differences. DESeq2 handles normalization automatically using the estimateSizeFactors method, which assumes that most genes are not differentially expressed. This approach scales the counts accordingly, allowing for accurate comparison of gene expression across samples.
 
 
 ***
