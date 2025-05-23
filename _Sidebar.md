@@ -13,6 +13,7 @@
 * [Functional annotation](Analysis-and-results#functional-annotation)
 * [Differential expression analysis](Analysis-and-results#differential-expression-analysis)
 * [Merqury (additional analysis)](Analysis-and-results#merqury)
+* [Assembly with Canu (additional analysis)](Analysis-and-results#canu)
 
 
 **[Questions](Questions)**
