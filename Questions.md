@@ -112,7 +112,49 @@ Number of contigs shows the fragmentation level of the assembly. N50 is the leng
 ***
 
 _13. ​How does your assembly compare with the reference assembly? What could have caused the differences?_
-My polished assembly focused only on chromosome 3 and resulted in 48 contigs with a total length of 16.98 Mb. The N50 was 2.06 Mb and the longest contig was 4.65 Mb. In comparison, the reference genome is 191.61 Mb and highly contiguous, with a contig N50 of 6.60 Mb and a longest contig of 15.0 Mb. BUSCO completeness in my assembly was low at 9.4%, compared to approximately 97% in the reference. The differences are expected due to assembling only one chromosome, but the high fragmentation and low gene content may also reflect uneven coverage, unresolved repeats, limited correction during polishing, and lack of manual curation.
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Metric</th>
+      <th>Reference Assembly</th>
+      <th>Your Polished Assembly (1/3 Chromosome)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Genome Size (bp)</td>
+      <td>191,608,406</td>
+      <td>16,957,658</td>
+    </tr>
+    <tr>
+      <td>Longest Contig (bp)</td>
+      <td>15,025,146</td>
+      <td>4,655,324</td>
+    </tr>
+    <tr>
+      <td>N50 (Contig, bp)</td>
+      <td>6,604,031</td>
+      <td>2,073,017</td>
+    </tr>
+    <tr>
+      <td>GC Ratio (%)</td>
+      <td>41.86</td>
+      <td>41.92</td>
+    </tr>
+    <tr>
+      <td>Number of Contigs</td>
+      <td>Not specified (likely fewer)</td>
+      <td>45</td>
+    </tr>
+    <tr>
+      <td>N's per 100 kbp</td>
+      <td>Not reported</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+
+My assembly is based on one full chromosome, so it is naturally smaller than the whole-genome reference. It is more fragmented, with shorter contigs and a lower N50, likely due to the absence of scaffolding and advanced long-read sequencing used in the reference. Differences in assembly tools, sequencing depth, and repeat resolution may also explain the disparity. Still, the similar GC content suggests good base-level accuracy in my assembly.
 
 _14.​ Do you think your assembly is better/worse than the public one?_
 
