@@ -12,8 +12,8 @@
 * [Structural annotation](Analysis-and-results#structural-annotation)
 * [Functional annotation](Analysis-and-results#functional-annotation)
 * [Differential expression analysis](Analysis-and-results#differential-expression-analysis)
-* [Merqury (additional analysis)](Analysis-and-results#merqury)
-* [Assembly with Canu (additional analysis)](Analysis-and-results#canu)
+* [Merqury (additional analysis)](Analysis-and-results#merqury-additional-analysis)
+* [Assembly with Canu (additional analysis)](Analysis-and-results#canu-additional-analysis)
 
 
 **[Questions](Questions)**
