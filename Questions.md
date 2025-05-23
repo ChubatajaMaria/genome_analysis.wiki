@@ -258,6 +258,7 @@ Within each condition, replicates show overall consistent coverage. Control samp
 
 _30.​ What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?_
 
+![gene counts](https://github.com/user-attachments/assets/d885e8ff-1dd1-4e21-bfc6-b24031e081fe)
 
 The histogram shows the distribution of total read counts per gene on a log10 scale. Most genes have log10-transformed counts between 2 and 4, corresponding to approximately 100 to 10,000 reads. A smaller number of genes have low counts (log10 < 1), while highly expressed genes (log10 > 4) are less frequent. The majority of genes are expressed, and a count of at least 10 reads is a reasonable threshold to consider a gene as expressed in this context.
 
